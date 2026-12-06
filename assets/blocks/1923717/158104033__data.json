@@ -1,0 +1,406 @@
+{
+ "id": "1818:12494",
+ "name": "tag",
+ "type": "COMPONENT",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "1818:12466",
+   "name": "Group 611",
+   "type": "GROUP",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "1818:12429",
+     "name": "Vector",
+     "type": "VECTOR",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 7427.0,
+      "y": 2338.999755859375,
+      "width": 336.62353515625,
+      "height": 287.8330078125
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.4313725531101227,
+        "g": 0.6196078658103943,
+        "b": 0.5882353186607361,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.3964972496032715,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:549"
+     },
+     "effects": []
+    },
+    {
+     "id": "1818:12345",
+     "name": "Exclude",
+     "type": "BOOLEAN_OPERATION",
+     "blendMode": "PASS_THROUGH",
+     "booleanOperation": "EXCLUDE",
+     "children": [
+      {
+       "id": "1818:12288",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 7543.0,
+        "y": 2410.0,
+        "width": 109.0,
+        "height": 157.0
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 1.0548487901687622,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "23:554"
+       },
+       "effects": []
+      },
+      {
+       "id": "1818:12341",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 7587.12255859375,
+        "y": 2418.724609375,
+        "width": 26.18212890625,
+        "height": 26.318359375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 1.1507501602172852,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "23:547"
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 7543.0,
+      "y": 2410.0,
+      "width": 109.0,
+      "height": 157.0
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.1725490242242813,
+        "g": 0.13725490868091583,
+        "b": 0.18039216101169586,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.1507501602172852,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:554"
+     },
+     "effects": []
+    },
+    {
+     "id": "1818:12426",
+     "name": "Vector",
+     "type": "VECTOR",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 7565.64892578125,
+      "y": 2452.0,
+      "width": 59.0,
+      "height": 49.067138671875
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.7450980544090271,
+        "g": 0.6666666865348816,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.3964972496032715,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:546"
+     },
+     "effects": []
+    },
+    {
+     "id": "1818:12427",
+     "name": "Vector",
+     "type": "VECTOR",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 7565.3896484375,
+      "y": 2465.81396484375,
+      "width": 65.8251953125,
+      "height": 55.771728515625
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.7450980544090271,
+        "g": 0.6666666865348816,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.3964972496032715,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:546"
+     },
+     "effects": []
+    },
+    {
+     "id": "1818:12428",
+     "name": "Vector",
+     "type": "VECTOR",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 7565.0,
+      "y": 2495.560546875,
+      "width": 35.568359375,
+      "height": 30.587890625
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.7450980544090271,
+        "g": 0.6666666865348816,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.3964972496032715,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:546"
+     },
+     "effects": []
+    },
+    {
+     "id": "1818:12425",
+     "name": "Vector",
+     "type": "VECTOR",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 7497.0,
+      "y": 2356.0,
+      "width": 119.90185546875,
+      "height": 80.828369140625
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.7450980544090271,
+        "g": 0.6666666865348816,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.3616230487823486,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "23:546"
+     },
+     "effects": []
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 7427.0,
+    "y": 2338.999755859375,
+    "width": 336.62353515625,
+    "height": 287.832763671875
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": []
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": 7435.0,
+  "y": 2323.0,
+  "width": 320.0,
+  "height": 320.0
+ },
+ "preserveRatio": true,
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "layoutAlign": "INHERIT",
+ "layoutGrow": 0.0,
+ "clipsContent": true,
+ "background": [],
+ "fills": [],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "exportSettings": [
+  {
+   "suffix": "",
+   "format": "PNG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 1.0
+   }
+  },
+  {
+   "suffix": "@2x",
+   "format": "PNG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 2.0
+   }
+  },
+  {
+   "suffix": "@3x",
+   "format": "PNG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 3.0
+   }
+  },
+  {
+   "suffix": "",
+   "format": "PNG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 4.0
+   }
+  },
+  {
+   "suffix": "",
+   "format": "JPG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 1.0
+   }
+  },
+  {
+   "suffix": "",
+   "format": "SVG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 1.0
+   }
+  },
+  {
+   "suffix": "",
+   "format": "PDF",
+   "constraint": {
+    "type": "SCALE",
+    "value": 1.0
+   }
+  }
+ ],
+ "effects": []
+}

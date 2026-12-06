@@ -1,0 +1,409 @@
+{
+ "id": "475:5131",
+ "name": "Line Breaks 1",
+ "type": "COMPONENT",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "475:5104",
+   "name": "Rectangle 24",
+   "type": "RECTANGLE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3479.0,
+    "y": 7232.0,
+    "width": 415.0,
+    "height": 354.0
+   },
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "effects": []
+  },
+  {
+   "id": "475:5106",
+   "name": "Rectangle 26",
+   "type": "RECTANGLE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3449.0,
+    "y": 7266.0,
+    "width": 354.0,
+    "height": 284.0
+   },
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "405:1847",
+    "effect": "448:3025"
+   },
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "visible": true,
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.10000000149011612
+     },
+     "blendMode": "NORMAL",
+     "offset": {
+      "x": 0.0,
+      "y": 1.0
+     },
+     "radius": 3.0,
+     "showShadowBehindNode": true
+    },
+    {
+     "type": "DROP_SHADOW",
+     "visible": true,
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.05999999865889549
+     },
+     "blendMode": "NORMAL",
+     "offset": {
+      "x": 0.0,
+      "y": 1.0
+     },
+     "radius": 2.0,
+     "showShadowBehindNode": true
+    }
+   ],
+   "rectangleCornerRadii": [
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ]
+  },
+  {
+   "id": "475:5108",
+   "name": "Rectangle 28",
+   "type": "RECTANGLE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3449.0,
+    "y": 7266.0,
+    "width": 354.0,
+    "height": 22.0
+   },
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.8705882430076599,
+      "g": 0.8313725590705872,
+      "b": 1.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "437:3497"
+   },
+   "effects": [],
+   "rectangleCornerRadii": [
+    0.0,
+    0.0,
+    8.0,
+    8.0
+   ]
+  },
+  {
+   "id": "475:5110",
+   "name": "Ellipse 16",
+   "type": "ELLIPSE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3435.0,
+    "y": 7273.0,
+    "width": 9.0,
+    "height": 9.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.7450980544090271,
+      "g": 0.6666666865348816,
+      "b": 1.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "1:72"
+   },
+   "effects": [],
+   "arcData": {
+    "startingAngle": 0.0,
+    "endingAngle": 6.2831854820251465,
+    "innerRadius": 0.0
+   }
+  },
+  {
+   "id": "475:5112",
+   "name": "Ellipse 18",
+   "type": "ELLIPSE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3421.0,
+    "y": 7273.0,
+    "width": 9.0,
+    "height": 9.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.7450980544090271,
+      "g": 0.6666666865348816,
+      "b": 1.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "1:72"
+   },
+   "effects": [],
+   "arcData": {
+    "startingAngle": 0.0,
+    "endingAngle": 6.2831854820251465,
+    "innerRadius": 0.0
+   }
+  },
+  {
+   "id": "475:5114",
+   "name": "Ellipse 20",
+   "type": "ELLIPSE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3407.0,
+    "y": 7273.0,
+    "width": 9.0,
+    "height": 9.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.7450980544090271,
+      "g": 0.6666666865348816,
+      "b": 1.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "1:72"
+   },
+   "effects": [],
+   "arcData": {
+    "startingAngle": 0.0,
+    "endingAngle": 6.2831854820251465,
+    "innerRadius": 0.0
+   }
+  },
+  {
+   "id": "475:5116",
+   "name": "Banking is defined as the business activity of accepting and safeguarding money owned by other individuals and entities,  and then lending out this money in order  to conduct economic activities such as making profit or simply covering  operating expenses.",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3421.0,
+    "y": 7322.0,
+    "width": 297.0,
+    "height": 228.0
+   },
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "effects": [],
+   "characters": "Banking is defined as the business activity of accepting and safeguarding money\nowned by other individuals and entities,  and then lending out this money in order  to conduct economic activities such as making profit or simply covering  operating expenses.",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "styles": {
+    "text": "405:2205"
+   },
+   "lineTypes": [
+    "NONE",
+    "NONE"
+   ],
+   "lineIndentations": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "475:5118",
+   "name": "Vector 3",
+   "type": "VECTOR",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -3279.5,
+    "y": 7323.0,
+    "width": 149.5,
+    "height": 148.0
+   },
+   "constraints": {
+    "vertical": "SCALE",
+    "horizontal": "SCALE"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 2.0,
+   "strokeAlign": "CENTER",
+   "effects": []
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": -3479.0,
+  "y": 7232.0,
+  "width": 415.0,
+  "height": 354.0
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": false,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "effects": []
+}

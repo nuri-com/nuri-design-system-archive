@@ -1,0 +1,5753 @@
+{
+ "id": "552:11262",
+ "name": "Frame 60",
+ "type": "FRAME",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "540:7922",
+   "name": "Group 549",
+   "type": "GROUP",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "540:7923",
+     "name": "Rectangle 36",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 35574.9609375,
+      "y": 38981.046875,
+      "width": 2173.85205078125,
+      "height": 4462.98388671875
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8274509906768799,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7924",
+     "name": "Rectangle 37",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 37864.09375,
+      "y": 38981.046875,
+      "width": 2173.85205078125,
+      "height": 2173.85205078125
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8274509906768799,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7925",
+     "name": "Rectangle 38",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 37864.09375,
+      "y": 41270.17578125,
+      "width": 2173.85205078125,
+      "height": 2173.85205078125
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8274509906768799,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7926",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7926;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7926;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 37427.67578125,
+          "y": 39071.625,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 37427.67578125,
+        "y": 39071.625,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 37419.44140625,
+      "y": 39063.390625,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    },
+    {
+     "id": "540:7927",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7927;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7927;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 39700.34375,
+          "y": 39071.625,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 39700.34375,
+        "y": 39071.625,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 39692.109375,
+      "y": 39063.390625,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    },
+    {
+     "id": "540:7928",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7928;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7928;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 39700.34375,
+          "y": 41360.75390625,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 39700.34375,
+        "y": 41360.75390625,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 39692.109375,
+      "y": 41352.51953125,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    },
+    {
+     "id": "540:7929",
+     "name": "Group 543",
+     "type": "GROUP",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "540:7930",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36192.96875,
+        "y": 40428.65625,
+        "width": 883.1552734375,
+        "height": 1268.7491455078125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.0,
+          "g": 0.21960784494876862,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:5"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7931",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36363.23046875,
+        "y": 41147.0234375,
+        "width": 275.02020263671875,
+        "height": 112.5256576538086
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7932",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36408.1171875,
+        "y": 41046.765625,
+        "width": 248.13804626464844,
+        "height": 94.6961441040039
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7933",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36884.0,
+        "y": 41186.171875,
+        "width": 87.55066680908203,
+        "height": 171.39923095703125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7934",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36204.29296875,
+        "y": 40485.2890625,
+        "width": 182.11773681640625,
+        "height": 157.54124450683594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7935",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36948.98046875,
+        "y": 41505.5546875,
+        "width": 126.71908569335938,
+        "height": 155.30288696289062
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7936",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 37019.08984375,
+        "y": 41372.20703125,
+        "width": 17.995155334472656,
+        "height": 45.16191101074219
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7937",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36950.7265625,
+        "y": 41280.6953125,
+        "width": 57.651058197021484,
+        "height": 96.40901947021484
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7938",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36241.8203125,
+        "y": 40573.37109375,
+        "width": 230.7104949951172,
+        "height": 268.0303955078125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7939",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36354.8984375,
+        "y": 40734.5546875,
+        "width": 526.3977661132812,
+        "height": 637.4468383789062
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7940",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36384.5859375,
+        "y": 41224.484375,
+        "width": 309.55120849609375,
+        "height": 312.623291015625
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7941",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36844.04296875,
+        "y": 41399.4453125,
+        "width": 208.2344512939453,
+        "height": 147.66842651367188
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7942",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36724.91015625,
+        "y": 41043.93359375,
+        "width": 131.58811950683594,
+        "height": 289.34649658203125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7943",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36827.87109375,
+        "y": 41087.375,
+        "width": 217.8970184326172,
+        "height": 369.7668151855469
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7944",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36709.0546875,
+        "y": 40969.73828125,
+        "width": 75.6897964477539,
+        "height": 34.173919677734375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7945",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36515.13671875,
+        "y": 40758.98828125,
+        "width": 95.53336334228516,
+        "height": 228.04977416992188
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7946",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36364.7734375,
+        "y": 40884.94921875,
+        "width": 402.1327209472656,
+        "height": 605.8026733398438
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7947",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36265.83984375,
+        "y": 40744.83203125,
+        "width": 53.92689514160156,
+        "height": 54.5567512512207
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7948",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36314.42578125,
+        "y": 40673.78125,
+        "width": 191.99014282226562,
+        "height": 227.48948669433594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7949",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36363.4609375,
+        "y": 40604.109375,
+        "width": 84.84223937988281,
+        "height": 73.86756896972656
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7950",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36217.80078125,
+        "y": 40538.359375,
+        "width": 193.04058837890625,
+        "height": 177.17820739746094
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7951",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36407.19921875,
+        "y": 41445.3046875,
+        "width": 144.09742736816406,
+        "height": 95.5040283203125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7952",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36193.08203125,
+        "y": 40424.453125,
+        "width": 151.52671813964844,
+        "height": 175.6650390625
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7953",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36547.703125,
+        "y": 41373.0546875,
+        "width": 114.36524963378906,
+        "height": 151.58651733398438
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7954",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36911.0234375,
+        "y": 41470.9375,
+        "width": 164.994873046875,
+        "height": 222.54859924316406
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7955",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36215.32421875,
+        "y": 40503.78125,
+        "width": 284.9475402832031,
+        "height": 506.7401123046875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7956",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36961.171875,
+        "y": 41301.3828125,
+        "width": 116.5336685180664,
+        "height": 448.0453796386719
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7957",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36133.23828125,
+        "y": 40239.046875,
+        "width": 80.71617889404297,
+        "height": 92.05741882324219
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7958",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36109.75,
+        "y": 40277.546875,
+        "width": 114.42686462402344,
+        "height": 67.4977798461914
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7959",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36983.03515625,
+        "y": 41636.03515625,
+        "width": 145.0518798828125,
+        "height": 266.2193603515625
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7960",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36593.14453125,
+        "y": 40557.8046875,
+        "width": 961.9464721679688,
+        "height": 494.526123046875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7961",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36592.46875,
+        "y": 40647.875,
+        "width": 286.5607604980469,
+        "height": 398.4751281738281
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7962",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36658.3359375,
+        "y": 40832.640625,
+        "width": 104.56293487548828,
+        "height": 54.9709358215332
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.14509804546833038,
+          "b": 0.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:11"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7963",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36647.1171875,
+        "y": 40720.66796875,
+        "width": 90.23717498779297,
+        "height": 37.52953338623047
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7964",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36764.10546875,
+        "y": 40749.25390625,
+        "width": 89.056884765625,
+        "height": 55.892234802246094
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7965",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 35756.1171875,
+        "y": 40018.56640625,
+        "width": 455.624755859375,
+        "height": 404.25164794921875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7966",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36200.50390625,
+        "y": 40151.86328125,
+        "width": 1.2109880447387695,
+        "height": 0.7835549712181091
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7967",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 35857.3984375,
+        "y": 40085.796875,
+        "width": 243.5034942626953,
+        "height": 264.9738464355469
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7968",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36103.6484375,
+        "y": 40197.125,
+        "width": 181.58309936523438,
+        "height": 342.915771484375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7969",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36716.68359375,
+        "y": 41671.57421875,
+        "width": 649.5932006835938,
+        "height": 615.4791870117188
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7970",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36377.06640625,
+        "y": 41733.3671875,
+        "width": 634.6182250976562,
+        "height": 662.2384033203125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7971",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36355.86328125,
+        "y": 41465.5859375,
+        "width": 661.2543334960938,
+        "height": 532.412109375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.14509804546833038,
+          "b": 0.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:11"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7972",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36734.921875,
+        "y": 41765.796875,
+        "width": 170.3168182373047,
+        "height": 103.75419616699219
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7973",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36637.265625,
+        "y": 41801.1171875,
+        "width": 148.10321044921875,
+        "height": 80.82748413085938
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7974",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36988.24609375,
+        "y": 41722.3046875,
+        "width": 28.705446243286133,
+        "height": 51.88339614868164
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7975",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36592.4453125,
+        "y": 41878.33984375,
+        "width": 85.5164794921875,
+        "height": 77.40771484375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7976",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36523.08203125,
+        "y": 41971.5234375,
+        "width": 25.69660758972168,
+        "height": 26.169897079467773
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7977",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36552.48828125,
+        "y": 41469.39453125,
+        "width": 87.31265258789062,
+        "height": 30.412376403808594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7978",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36493.80859375,
+        "y": 41979.7734375,
+        "width": 20.819852828979492,
+        "height": 16.7275333404541
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7979",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36357.0703125,
+        "y": 41467.57421875,
+        "width": 636.6066284179688,
+        "height": 522.8968505859375
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7980",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36355.84375,
+        "y": 41504.0234375,
+        "width": 111.77461242675781,
+        "height": 177.24195861816406
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7981",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36360.640625,
+        "y": 41536.4140625,
+        "width": 315.01239013671875,
+        "height": 243.04904174804688
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7982",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36375.8359375,
+        "y": 41822.359375,
+        "width": 165.66098022460938,
+        "height": 92.74633026123047
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7983",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36442.0,
+        "y": 41465.3046875,
+        "width": 235.33152770996094,
+        "height": 66.7664566040039
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7984",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36557.37890625,
+        "y": 41659.375,
+        "width": 401.4974060058594,
+        "height": 317.7915954589844
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7985",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36894.10546875,
+        "y": 41578.765625,
+        "width": 65.8174057006836,
+        "height": 57.90486526489258
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7986",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36671.28515625,
+        "y": 41496.7734375,
+        "width": 158.40966796875,
+        "height": 146.7737274169922
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7987",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36477.640625,
+        "y": 41928.953125,
+        "width": 98.79576873779297,
+        "height": 68.44855499267578
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7988",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36962.296875,
+        "y": 41681.12890625,
+        "width": 53.641685485839844,
+        "height": 105.5176773071289
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.9686274528503418,
+          "g": 0.6980392336845398,
+          "b": 0.800000011920929,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:13"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7989",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 37247.71484375,
+        "y": 41454.19140625,
+        "width": 193.57147216796875,
+        "height": 300.95025634765625
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7990",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36745.52734375,
+        "y": 41965.33984375,
+        "width": 185.3533935546875,
+        "height": 351.6753234863281
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7991",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36662.26171875,
+        "y": 41602.12890625,
+        "width": 110.49478149414062,
+        "height": 156.77371215820312
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7992",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 37092.4609375,
+        "y": 41886.4609375,
+        "width": 173.56324768066406,
+        "height": 255.47740173339844
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7993",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 36316.61328125,
+        "y": 41690.05859375,
+        "width": 374.18731689453125,
+        "height": 158.20875549316406
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7994",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 35825.69921875,
+        "y": 41846.01953125,
+        "width": 531.3546142578125,
+        "height": 549.2296752929688
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.4313725531101227,
+          "g": 0.6196078658103943,
+          "b": 0.5882353186607361,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 7.001833438873291,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "219:1167"
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 35756.1171875,
+      "y": 40018.56640625,
+      "width": 1798.973876953125,
+      "height": 2377.040771484375
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 7.001833438873291,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": []
+    },
+    {
+     "id": "540:7995",
+     "name": "Group 544",
+     "type": "GROUP",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "540:7996",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38358.41015625,
+        "y": 41699.14453125,
+        "width": 713.3953247070312,
+        "height": 931.2116088867188
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.7450980544090271,
+          "g": 0.6666666865348816,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "485:6598"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:7997",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38545.8046875,
+        "y": 41700.55859375,
+        "width": 154.8173370361328,
+        "height": 90.11747741699219
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7998",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38636.95703125,
+        "y": 41704.6484375,
+        "width": 61.622711181640625,
+        "height": 46.19581604003906
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:7999",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38654.20703125,
+        "y": 41793.24609375,
+        "width": 30.208293914794922,
+        "height": 7.800754547119141
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8000",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38583.1328125,
+        "y": 41699.03515625,
+        "width": 117.39899444580078,
+        "height": 66.18539428710938
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8001",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38482.96875,
+        "y": 41709.05859375,
+        "width": 213.55531311035156,
+        "height": 92.0409927368164
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8002",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38662.07421875,
+        "y": 42448.578125,
+        "width": 11.071520805358887,
+        "height": 5.810502052307129
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8003",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38579.2734375,
+        "y": 42484.5546875,
+        "width": 24.96380615234375,
+        "height": 33.45984649658203
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8004",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38606.7421875,
+        "y": 42348.25390625,
+        "width": 24.76449966430664,
+        "height": 112.02214813232422
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8005",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38443.05859375,
+        "y": 41928.32421875,
+        "width": 253.5176544189453,
+        "height": 341.017578125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8006",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38674.19140625,
+        "y": 41865.39453125,
+        "width": 40.54105758666992,
+        "height": 28.457887649536133
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8007",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38627.03515625,
+        "y": 42463.36328125,
+        "width": 50.34758377075195,
+        "height": 22.603403091430664
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8008",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38358.46484375,
+        "y": 42101.12890625,
+        "width": 38.4424934387207,
+        "height": 47.043174743652344
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8009",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38391.92578125,
+        "y": 41747.2890625,
+        "width": 297.9396057128906,
+        "height": 334.3885192871094
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8010",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38524.71875,
+        "y": 42336.7578125,
+        "width": 61.67521286010742,
+        "height": 14.98023796081543
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8011",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38610.99609375,
+        "y": 41829.5859375,
+        "width": 98.2137680053711,
+        "height": 55.31844711303711
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8012",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38365.1484375,
+        "y": 42140.51953125,
+        "width": 84.83457946777344,
+        "height": 84.33175659179688
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8013",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38485.4375,
+        "y": 42354.08984375,
+        "width": 93.5708236694336,
+        "height": 45.56391906738281
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8014",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38534.68359375,
+        "y": 42426.34375,
+        "width": 65.77168273925781,
+        "height": 63.40565872192383
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8015",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38444.11328125,
+        "y": 42084.6015625,
+        "width": 68.8174819946289,
+        "height": 67.55179595947266
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8016",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38479.140625,
+        "y": 42390.61328125,
+        "width": 114.84754943847656,
+        "height": 79.10774993896484
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8017",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38901.1796875,
+        "y": 42439.0390625,
+        "width": 50.85544204711914,
+        "height": 28.58306884765625
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8018",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38832.828125,
+        "y": 42186.72265625,
+        "width": 96.29435729980469,
+        "height": 62.63361358642578
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8019",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38580.9921875,
+        "y": 41904.203125,
+        "width": 80.36493682861328,
+        "height": 60.25910568237305
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8020",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38906.47265625,
+        "y": 42081.7265625,
+        "width": 0.0,
+        "height": 0.9441924095153809
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8021",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38741.73828125,
+        "y": 42063.9453125,
+        "width": 50.03260040283203,
+        "height": 61.780208587646484
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8022",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38878.77734375,
+        "y": 42476.94921875,
+        "width": 57.32316207885742,
+        "height": 21.974090576171875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8023",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38546.8515625,
+        "y": 42111.25390625,
+        "width": 524.2731323242188,
+        "height": 396.0112609863281
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8024",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38796.93359375,
+        "y": 42071.34765625,
+        "width": 138.7117462158203,
+        "height": 129.9819793701172
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8025",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38908.0625,
+        "y": 42397.97265625,
+        "width": 56.22353744506836,
+        "height": 58.84804916381836
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8026",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38682.890625,
+        "y": 42581.00390625,
+        "width": 0.49654343724250793,
+        "height": 0.324292927980423
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8027",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38725.51171875,
+        "y": 42522.60546875,
+        "width": 23.007610321044922,
+        "height": 20.699369430541992
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8028",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38613.828125,
+        "y": 42066.46484375,
+        "width": 2.203542709350586,
+        "height": 0.7872541546821594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8029",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38576.8984375,
+        "y": 42552.7578125,
+        "width": 101.42755126953125,
+        "height": 77.3370590209961
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8030",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38758.09375,
+        "y": 42452.2578125,
+        "width": 7.056865215301514,
+        "height": 26.079954147338867
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8031",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38798.125,
+        "y": 42020.36328125,
+        "width": 0.4376141130924225,
+        "height": 0.31050464510917664
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8032",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38765.9609375,
+        "y": 41993.9921875,
+        "width": 99.75022888183594,
+        "height": 96.70802307128906
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8033",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38608.31640625,
+        "y": 42481.14453125,
+        "width": 151.67013549804688,
+        "height": 120.57068634033203
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8034",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38620.203125,
+        "y": 42353.234375,
+        "width": 43.599735260009766,
+        "height": 100.79888153076172
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8035",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38759.78125,
+        "y": 42371.80078125,
+        "width": 48.95355987548828,
+        "height": 62.147674560546875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8036",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38632.97265625,
+        "y": 42305.68359375,
+        "width": 49.02946090698242,
+        "height": 53.628929138183594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8037",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38693.69921875,
+        "y": 42424.03515625,
+        "width": 71.2717514038086,
+        "height": 75.83506774902344
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8038",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38727.10546875,
+        "y": 42216.59765625,
+        "width": 95.93124389648438,
+        "height": 218.2402801513672
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8039",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38640.46875,
+        "y": 42255.3203125,
+        "width": 109.09468841552734,
+        "height": 217.06936645507812
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8040",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38808.97265625,
+        "y": 42299.8984375,
+        "width": 78.04347229003906,
+        "height": 157.07730102539062
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8041",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38522.15625,
+        "y": 42080.62890625,
+        "width": 254.59674072265625,
+        "height": 207.04327392578125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8042",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38733.359375,
+        "y": 42065.2578125,
+        "width": 20.862812042236328,
+        "height": 35.295291900634766
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8043",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38631.28515625,
+        "y": 42497.8828125,
+        "width": 39.333648681640625,
+        "height": 25.016300201416016
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8044",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38471.23046875,
+        "y": 42231.19921875,
+        "width": 41.37971496582031,
+        "height": 18.513952255249023
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8045",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38590.8984375,
+        "y": 42469.1875,
+        "width": 70.3281021118164,
+        "height": 45.102455139160156
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8046",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38670.59765625,
+        "y": 42497.8828125,
+        "width": 0.021824989467859268,
+        "height": 0.6822015047073364
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8047",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38592.89453125,
+        "y": 42299.41796875,
+        "width": 46.588253021240234,
+        "height": 36.14958190917969
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8048",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38478.8359375,
+        "y": 42337.65625,
+        "width": 142.32424926757812,
+        "height": 151.77577209472656
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8049",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38426.390625,
+        "y": 42066.640625,
+        "width": 101.01554870605469,
+        "height": 133.97817993164062
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8050",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38359.890625,
+        "y": 42102.546875,
+        "width": 77.19868469238281,
+        "height": 91.14920043945312
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8051",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38416.05859375,
+        "y": 42159.76953125,
+        "width": 68.2308120727539,
+        "height": 80.2402572631836
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8052",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38391.0,
+        "y": 41923.109375,
+        "width": 43.724327087402344,
+        "height": 69.51922607421875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8053",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38358.15234375,
+        "y": 42106.2734375,
+        "width": 13.796795845031738,
+        "height": 29.47398567199707
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8054",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38399.90234375,
+        "y": 42008.3984375,
+        "width": 42.619895935058594,
+        "height": 53.66324234008789
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8055",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38544.86328125,
+        "y": 42460.30859375,
+        "width": 34.908424377441406,
+        "height": 28.971288681030273
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8056",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38569.9296875,
+        "y": 42534.23046875,
+        "width": 136.85470581054688,
+        "height": 82.90800476074219
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8057",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38569.03515625,
+        "y": 42490.6953125,
+        "width": 17.15945053100586,
+        "height": 27.339303970336914
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8058",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38707.44921875,
+        "y": 42506.58203125,
+        "width": 48.081478118896484,
+        "height": 70.80057525634766
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8059",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38931.96484375,
+        "y": 42386.92578125,
+        "width": 40.566650390625,
+        "height": 44.39695358276367
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8060",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38839.4375,
+        "y": 42290.73046875,
+        "width": 222.10450744628906,
+        "height": 226.55067443847656
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8061",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38786.59375,
+        "y": 42060.015625,
+        "width": 197.7926788330078,
+        "height": 234.0116424560547
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8062",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38950.0390625,
+        "y": 42235.4453125,
+        "width": 48.66898727416992,
+        "height": 60.00100326538086
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8063",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38900.95703125,
+        "y": 42193.34765625,
+        "width": 10.127328872680664,
+        "height": 1.2439134120941162
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8064",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38880.67578125,
+        "y": 42064.9453125,
+        "width": 39.62228775024414,
+        "height": 46.99187469482422
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8065",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38548.79296875,
+        "y": 41814.734375,
+        "width": 171.99305725097656,
+        "height": 78.35295867919922
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8066",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38597.203125,
+        "y": 41901.62109375,
+        "width": 60.786556243896484,
+        "height": 49.965492248535156
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8067",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38486.18359375,
+        "y": 42013.49609375,
+        "width": 86.42560577392578,
+        "height": 68.86492919921875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8068",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38464.265625,
+        "y": 41969.87109375,
+        "width": 40.46839141845703,
+        "height": 35.52318572998047
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8069",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38574.3359375,
+        "y": 41923.2421875,
+        "width": 68.12582397460938,
+        "height": 80.55522918701172
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8070",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38555.88671875,
+        "y": 41943.53515625,
+        "width": 19.70470428466797,
+        "height": 72.8978500366211
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8071",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38490.41796875,
+        "y": 42068.87890625,
+        "width": 21.514007568359375,
+        "height": 12.541617393493652
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8072",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38401.26171875,
+        "y": 41782.84765625,
+        "width": 88.9451904296875,
+        "height": 88.87237548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8073",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39043.3359375,
+        "y": 42406.515625,
+        "width": 15.698212623596191,
+        "height": 42.52958297729492
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8074",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38977.75,
+        "y": 42316.78125,
+        "width": 58.44457244873047,
+        "height": 103.89228057861328
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8075",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38746.12890625,
+        "y": 41985.41796875,
+        "width": 75.63006591796875,
+        "height": 69.97677612304688
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8076",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38589.9765625,
+        "y": 42023.66796875,
+        "width": 85.83863067626953,
+        "height": 55.20647048950195
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8077",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38651.7890625,
+        "y": 41925.33984375,
+        "width": 10.435139656066895,
+        "height": 28.3366641998291
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8078",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38888.01171875,
+        "y": 42056.55078125,
+        "width": 40.06859588623047,
+        "height": 19.14250373840332
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8079",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38826.49609375,
+        "y": 41998.7578125,
+        "width": 35.767757415771484,
+        "height": 51.9205436706543
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8080",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38886.75390625,
+        "y": 42063.63671875,
+        "width": 18.52385139465332,
+        "height": 7.976312160491943
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 0.5490196347236633,
+          "b": 0.3529411852359772,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:122"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8081",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38596.52734375,
+        "y": 42503.55078125,
+        "width": 733.5084228515625,
+        "height": 560.0859985351562
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.4313725531101227,
+          "g": 0.6196078658103943,
+          "b": 0.5882353186607361,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "3:121"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8082",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38400.8828125,
+        "y": 41813.9453125,
+        "width": 418.7325744628906,
+        "height": 610.2483520507812
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokeWeight": 21.974395751953125,
+       "strokeAlign": "CENTER",
+       "strokeCap": "ROUND",
+       "styles": {
+        "stroke": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8083",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38909.99609375,
+        "y": 42392.62890625,
+        "width": 62.77200698852539,
+        "height": 61.525856018066406
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8084",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38775.65625,
+        "y": 42044.82421875,
+        "width": 66.20297241210938,
+        "height": 109.3398666381836
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 5.244486331939697,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8085",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39115.70703125,
+        "y": 41780.69921875,
+        "width": 347.56597900390625,
+        "height": 310.7634582519531
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.7450980544090271,
+          "g": 0.6666666865348816,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.891860485076904,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "485:6598"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8086",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39131.828125,
+        "y": 42176.3515625,
+        "width": 157.73291015625,
+        "height": 149.4530029296875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.7450980544090271,
+          "g": 0.6666666865348816,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.891860485076904,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "485:6598"
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 38358.15234375,
+      "y": 41699.03515625,
+      "width": 1105.120361328125,
+      "height": 1364.60107421875
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": []
+    },
+    {
+     "id": "540:8087",
+     "name": "Group 545",
+     "type": "GROUP",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "540:8088",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38961.46484375,
+        "y": 39491.578125,
+        "width": 66.09748840332031,
+        "height": 68.73116302490234
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8089",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38200.55859375,
+        "y": 39924.44140625,
+        "width": 37.57742691040039,
+        "height": 94.2921142578125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8090",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38578.84765625,
+        "y": 39535.984375,
+        "width": 66.22053527832031,
+        "height": 68.70003509521484
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8091",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38200.9765625,
+        "y": 39646.98046875,
+        "width": 1173.584228515625,
+        "height": 915.0553588867188
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.7450980544090271,
+          "g": 0.6666666865348816,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "485:6598"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8092",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38846.8125,
+        "y": 39518.33984375,
+        "width": 150.3148651123047,
+        "height": 443.1106872558594
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8093",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38605.765625,
+        "y": 39556.38671875,
+        "width": 225.27210998535156,
+        "height": 408.4227600097656
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8094",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38254.62109375,
+        "y": 39794.83984375,
+        "width": 166.13345336914062,
+        "height": 47.00292205810547
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8095",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39230.25390625,
+        "y": 39668.609375,
+        "width": 144.23956298828125,
+        "height": 350.3268127441406
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8096",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38420.6484375,
+        "y": 39850.4296875,
+        "width": 202.8446807861328,
+        "height": 294.1264343261719
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8097",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39014.828125,
+        "y": 40169.5234375,
+        "width": 240.0474090576172,
+        "height": 345.645263671875
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8098",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38653.296875,
+        "y": 39782.4375,
+        "width": 320.3759765625,
+        "height": 776.7520141601562
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "effects": []
+      },
+      {
+       "id": "540:8099",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 39189.4453125,
+        "y": 40295.89453125,
+        "width": 88.41388702392578,
+        "height": 211.62648010253906
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.0,
+          "g": 0.21960784494876862,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:5"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8100",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38893.64453125,
+        "y": 39644.21484375,
+        "width": 409.6357116699219,
+        "height": 809.1205444335938
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.0,
+          "g": 0.21960784494876862,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:5"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8101",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38498.1171875,
+        "y": 39878.21484375,
+        "width": 330.244384765625,
+        "height": 679.8308715820312
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.0,
+          "g": 0.21960784494876862,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:5"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8102",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38202.3671875,
+        "y": 39797.63671875,
+        "width": 372.08734130859375,
+        "height": 328.5675354003906
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.0,
+          "g": 0.21960784494876862,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "6:5"
+       },
+       "effects": []
+      },
+      {
+       "id": "540:8103",
+       "name": "Vector",
+       "type": "VECTOR",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": 38872.546875,
+        "y": 39645.33203125,
+        "width": 547.025390625,
+        "height": 901.7088012695312
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.1725490242242813,
+          "g": 0.13725490868091583,
+          "b": 0.18039216101169586,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 4.934180736541748,
+       "strokeAlign": "INSIDE",
+       "styles": {
+        "fill": "1:75"
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 38200.55859375,
+      "y": 39491.578125,
+      "width": 1219.0123291015625,
+      "height": 1070.459228515625
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 9.449912071228027,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": []
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 35574.9609375,
+    "y": 38981.046875,
+    "width": 4462.9853515625,
+    "height": 4462.9853515625
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 16.468576431274414,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": []
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": 35574.9609375,
+  "y": 38981.046875,
+  "width": 4462.9853515625,
+  "height": 4462.9853515625
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": false,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "effects": []
+}

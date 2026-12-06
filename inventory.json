@@ -1,0 +1,1799 @@
+{
+ "styleguide": {
+  "id": 53191,
+  "name": "Nuri design-system",
+  "share_id": "5ad970576",
+  "custom_domain": "",
+  "team": "Nuri",
+  "created_at": "2021-02-25T09:39:08.631Z",
+  "updated_at": "2025-03-05T12:19:53.849Z"
+ },
+ "navigations": [
+  {
+   "id": 112077,
+   "uid": "106933",
+   "name": "Content",
+   "url": "",
+   "order": 4,
+   "visibility": "visible",
+   "parent_nav_id": null,
+   "is_group": null
+  },
+  {
+   "id": 71413,
+   "uid": "253818",
+   "name": "Download & Resources",
+   "url": "",
+   "order": 5,
+   "visibility": "",
+   "parent_nav_id": null,
+   "is_group": null
+  },
+  {
+   "id": 71411,
+   "uid": "88b085",
+   "name": "Identity",
+   "url": "",
+   "order": 2,
+   "visibility": "",
+   "parent_nav_id": null,
+   "is_group": null
+  },
+  {
+   "id": 71410,
+   "uid": "42c00b",
+   "name": "Brand",
+   "url": "",
+   "order": 1,
+   "visibility": "hidden",
+   "parent_nav_id": null,
+   "is_group": null
+  },
+  {
+   "id": 71409,
+   "uid": "8245e7",
+   "name": "Product",
+   "url": "",
+   "order": 3,
+   "visibility": "visible",
+   "parent_nav_id": null,
+   "is_group": null
+  }
+ ],
+ "pages": [
+  {
+   "id": 1322100,
+   "uid": "35f8b7",
+   "name": "Design Principles (WIP)",
+   "path": "Digital overview",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446549,
+   "updated": "2022-01-31T10:36:49.858Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "7706a4",
+     "name": "Principles",
+     "order": 1
+    },
+    {
+     "uid": "006459",
+     "name": "Ways of working",
+     "order": 2
+    }
+   ],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1322101,
+   "uid": "92ad9c",
+   "name": "Release notes",
+   "path": "Digital overview",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446541,
+   "updated": "2022-03-09T13:09:41.059Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1322102,
+   "uid": "22d938",
+   "name": "Colours",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447255,
+   "updated": "2022-04-05T08:48:34.357Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 12,
+   "has_intro": true
+  },
+  {
+   "id": 1322103,
+   "uid": "58265b",
+   "name": "Typography",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447282,
+   "updated": "2022-05-13T07:31:19.843Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "35d7bd",
+     "name": "Overview Font Styles",
+     "order": 1
+    },
+    {
+     "uid": "953c55",
+     "name": "Details",
+     "order": 2
+    },
+    {
+     "uid": "460a95",
+     "name": "Usage",
+     "order": 3
+    }
+   ],
+   "blocks": 12,
+   "has_intro": true
+  },
+  {
+   "id": 1322104,
+   "uid": "81ce90",
+   "name": "Introduction",
+   "path": "Digital overview",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446555,
+   "updated": "2022-01-14T13:27:05.371Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1322106,
+   "uid": "493d4d",
+   "name": "Layout",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95447270,
+   "updated": "2022-05-12T08:29:19.209Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "137daf",
+     "name": "Anatomy",
+     "order": 1
+    },
+    {
+     "uid": "786f73",
+     "name": "Grid",
+     "order": 2
+    },
+    {
+     "uid": "11f521",
+     "name": "Spacing",
+     "order": 3
+    },
+    {
+     "uid": "56984a",
+     "name": "Breakpoints",
+     "order": 4
+    }
+   ],
+   "blocks": 6,
+   "has_intro": true
+  },
+  {
+   "id": 1322107,
+   "uid": "1054df",
+   "name": "Button",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447360,
+   "updated": "2022-05-02T09:42:36.403Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "32e1a2",
+     "name": "Design",
+     "order": 1
+    },
+    {
+     "uid": "09d7b1",
+     "name": "Usage",
+     "order": 2
+    },
+    {
+     "uid": "93e007",
+     "name": "Code",
+     "order": 3
+    }
+   ],
+   "blocks": 19,
+   "has_intro": true
+  },
+  {
+   "id": 1322108,
+   "uid": "331a73",
+   "name": "Design tokens",
+   "path": "Resources",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95447365,
+   "updated": "2021-06-07T06:58:28.956Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1322110,
+   "uid": "39aa69",
+   "name": "___cover",
+   "path": "___cover",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 95447366,
+   "updated": "2022-01-31T14:41:34.615Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1511177,
+   "uid": "2837e7",
+   "name": "Digital overview",
+   "path": "Digital overview",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446536,
+   "updated": "2022-04-21T12:51:01.189Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1511985,
+   "uid": "490743",
+   "name": "Visual",
+   "path": "Visual",
+   "navigation": "Identity",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 95446944,
+   "updated": "2021-12-06T09:53:11.177Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1511986,
+   "uid": "175767",
+   "name": "Verbal",
+   "path": "Verbal",
+   "navigation": "Identity",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 95447223,
+   "updated": "2022-03-04T16:38:47.604Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1511987,
+   "uid": "924344",
+   "name": "Logo",
+   "path": "Visual",
+   "navigation": "Identity",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 95446930,
+   "updated": "2022-02-11T16:50:41.935Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "899036",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "31ddfd",
+     "name": "Primary",
+     "order": 2
+    },
+    {
+     "uid": "602cd3",
+     "name": "Secondary",
+     "order": 3
+    },
+    {
+     "uid": "89c36d",
+     "name": "Fallback",
+     "order": 4
+    }
+   ],
+   "blocks": 8,
+   "has_intro": true
+  },
+  {
+   "id": 1511988,
+   "uid": "66a368",
+   "name": "Colours",
+   "path": "Visual",
+   "navigation": "Identity",
+   "visibility": "visible",
+   "nav_visibility": "",
+   "version_id": 95446918,
+   "updated": "2022-04-05T08:20:16.506Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 7,
+   "has_intro": false
+  },
+  {
+   "id": 1511989,
+   "uid": "901eaf",
+   "name": "Typography ",
+   "path": "Visual",
+   "navigation": "Identity",
+   "visibility": "hidden",
+   "nav_visibility": "",
+   "version_id": 95446936,
+   "updated": "2022-01-05T11:39:13.675Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1511990,
+   "uid": "8543bc",
+   "name": "Illustration",
+   "path": "Imagery",
+   "navigation": "Identity",
+   "visibility": "visible",
+   "nav_visibility": "",
+   "version_id": 95446856,
+   "updated": "2022-04-12T08:14:32.993Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "65eba3",
+     "name": "Intro",
+     "order": 1
+    },
+    {
+     "uid": "68a14d",
+     "name": "Principles",
+     "order": 2
+    },
+    {
+     "uid": "00e72b",
+     "name": "Construction",
+     "order": 3
+    }
+   ],
+   "blocks": 6,
+   "has_intro": false
+  },
+  {
+   "id": 1513100,
+   "uid": "0256d5",
+   "name": "Illustrations",
+   "path": "Visual Identity",
+   "navigation": "Download & Resources",
+   "visibility": "visible",
+   "nav_visibility": "",
+   "version_id": 110510323,
+   "updated": "2025-03-05T12:19:53.846Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 1,
+   "has_intro": false
+  },
+  {
+   "id": 1591769,
+   "uid": "33d40f",
+   "name": "Logo",
+   "path": "Visual Identity",
+   "navigation": "Download & Resources",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 105066295,
+   "updated": "2024-11-18T10:32:00.325Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 4,
+   "has_intro": true
+  },
+  {
+   "id": 1617026,
+   "uid": "220316",
+   "name": "Website Assets",
+   "path": "Visual",
+   "navigation": "Identity",
+   "visibility": "hidden",
+   "nav_visibility": "",
+   "version_id": 95446940,
+   "updated": "2022-01-05T11:39:16.109Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1654688,
+   "uid": "202ed0",
+   "name": "Maps",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95447234,
+   "updated": "2021-10-07T11:43:58.728Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1867979,
+   "uid": "77bda9",
+   "name": "Photography",
+   "path": "Imagery",
+   "navigation": "Identity",
+   "visibility": "hidden",
+   "nav_visibility": "",
+   "version_id": 95446861,
+   "updated": "2021-12-01T16:36:28.658Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "71a17b",
+     "name": "Intro",
+     "order": 1
+    },
+    {
+     "uid": "6900bc",
+     "name": "Product",
+     "order": 2
+    },
+    {
+     "uid": "679244",
+     "name": "Lifestyle",
+     "order": 3
+    }
+   ],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 1867980,
+   "uid": "444b92",
+   "name": "Icons",
+   "path": "Imagery",
+   "navigation": "Identity",
+   "visibility": "visible",
+   "nav_visibility": "",
+   "version_id": 95446842,
+   "updated": "2022-03-04T16:19:51.588Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "06420a",
+     "name": "Intro ",
+     "order": 1
+    },
+    {
+     "uid": "26bff8",
+     "name": "Construction",
+     "order": 2
+    }
+   ],
+   "blocks": 10,
+   "has_intro": true
+  },
+  {
+   "id": 1922958,
+   "uid": "136e8d",
+   "name": "Actions",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95447307,
+   "updated": "2022-03-10T09:28:07.204Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1933763,
+   "uid": "254983",
+   "name": "Overlays",
+   "path": "Overlays",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446494,
+   "updated": "2022-03-09T13:53:40.049Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1933764,
+   "uid": "4119f3",
+   "name": "Alerts",
+   "path": "Overlays",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446513,
+   "updated": "2021-12-01T15:58:27.782Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1933776,
+   "uid": "7654b5",
+   "name": "Snackbar",
+   "path": "Overlays",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446511,
+   "updated": "2022-05-02T09:49:18.292Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "2369a5",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "212003",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 6,
+   "has_intro": true
+  },
+  {
+   "id": 1946372,
+   "uid": "47fb22",
+   "name": "Modals",
+   "path": "Overlays",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446530,
+   "updated": "2022-05-02T09:49:47.314Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "263757",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "9038c1",
+     "name": "Usage",
+     "order": 2
+    },
+    {
+     "uid": "663faa",
+     "name": "Content guidelines",
+     "order": 3
+    }
+   ],
+   "blocks": 7,
+   "has_intro": true
+  },
+  {
+   "id": 1959939,
+   "uid": "157de1",
+   "name": "Accessibility",
+   "path": "Digital Responsibility",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446490,
+   "updated": "2022-01-13T14:19:53.539Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "459acd",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "14faad",
+     "name": "Why care",
+     "order": 2
+    },
+    {
+     "uid": "254506",
+     "name": "Best practices",
+     "order": 3
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 1962175,
+   "uid": "01e033",
+   "name": "Icons",
+   "path": "Visual Identity",
+   "navigation": "Download & Resources",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 110510311,
+   "updated": "2025-03-05T12:19:48.852Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 1,
+   "has_intro": false
+  },
+  {
+   "id": 2077667,
+   "uid": "346b4c",
+   "name": "Slack Themes",
+   "path": "Touchpoint",
+   "navigation": "Download & Resources",
+   "visibility": null,
+   "nav_visibility": "",
+   "version_id": 95446900,
+   "updated": "2022-02-11T16:47:49.474Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 2190824,
+   "uid": "79882f",
+   "name": "Imagery",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447293,
+   "updated": "2021-12-21T10:19:18.325Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "35734f",
+     "name": "Usage Intro",
+     "order": 1
+    },
+    {
+     "uid": "349a38",
+     "name": "Icons",
+     "order": 2
+    },
+    {
+     "uid": "08e7bc",
+     "name": "Illustrations",
+     "order": 3
+    }
+   ],
+   "blocks": 3,
+   "has_intro": false
+  },
+  {
+   "id": 2215052,
+   "uid": "60e6ab",
+   "name": "Navigational",
+   "path": "Navigational",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446786,
+   "updated": "2022-03-09T13:52:58.627Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 2215100,
+   "uid": "820ef3",
+   "name": "App Bar",
+   "path": "Navigational",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446802,
+   "updated": "2022-05-02T09:50:19.692Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "73a317",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "091c94",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 4,
+   "has_intro": true
+  },
+  {
+   "id": 2215497,
+   "uid": "2186da",
+   "name": "Tabbar",
+   "path": "Navigational",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446820,
+   "updated": "2022-03-09T12:39:04.406Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "45db22",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "144edf",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2235791,
+   "uid": "47fc1e",
+   "name": "Indicator & Loading",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446866,
+   "updated": "2022-03-09T13:53:22.790Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2235794,
+   "uid": "83762f",
+   "name": "Progress Bar",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446886,
+   "updated": "2022-05-02T09:51:34.962Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "9133ff",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "88bbf6",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2235807,
+   "uid": "81a888",
+   "name": "Badge",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446893,
+   "updated": "2022-03-10T09:50:03.067Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "25e628",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "99bc8d",
+     "name": "Usage ",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2235952,
+   "uid": "51b6b8",
+   "name": "Progress Steps",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446881,
+   "updated": "2022-05-02T09:51:52.979Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "9133ff",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "88bbf6",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2236033,
+   "uid": "338a96",
+   "name": "Forms",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446735,
+   "updated": "2022-03-10T09:30:15.611Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2236036,
+   "uid": "51a2a1",
+   "name": "Checkbox",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446721,
+   "updated": "2022-05-02T09:44:10.969Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "34c42f",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "45782b",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 5,
+   "has_intro": true
+  },
+  {
+   "id": 2238061,
+   "uid": "766e3d",
+   "name": "Radio Button",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446731,
+   "updated": "2022-04-27T07:21:24.797Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "34c42f",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "45782b",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 5,
+   "has_intro": true
+  },
+  {
+   "id": 2238145,
+   "uid": "0385a0",
+   "name": "Switch",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446754,
+   "updated": "2022-03-09T12:43:46.907Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "34c42f",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "45782b",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2238985,
+   "uid": "385c09",
+   "name": "Slider",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446745,
+   "updated": "2022-03-09T12:44:16.149Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "34c42f",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "45782b",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2239104,
+   "uid": "628343",
+   "name": "Content Display",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446652,
+   "updated": "2022-03-10T09:31:26.804Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2239105,
+   "uid": "57934d",
+   "name": "Bottom Sheet",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446680,
+   "updated": "2022-05-02T09:46:32.548Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "62599f",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "485bda",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 11,
+   "has_intro": true
+  },
+  {
+   "id": 2245427,
+   "uid": "333ffe",
+   "name": "Cards",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446640,
+   "updated": "2022-05-02T09:47:11.262Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "56a9c9",
+     "name": "Info Card",
+     "order": 1
+    },
+    {
+     "uid": "42ec5d",
+     "name": "Inline Info Card",
+     "order": 3
+    },
+    {
+     "uid": "342592",
+     "name": "Editorial Card",
+     "order": 4
+    },
+    {
+     "uid": "97e44a",
+     "name": "Basic Card",
+     "order": 4
+    }
+   ],
+   "blocks": 19,
+   "has_intro": true
+  },
+  {
+   "id": 2246137,
+   "uid": "54dfed",
+   "name": "List Group",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446700,
+   "updated": "2022-03-09T12:48:20.246Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "86a4f2",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "536bd3",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 5,
+   "has_intro": true
+  },
+  {
+   "id": 2250428,
+   "uid": "38d67e",
+   "name": "Imagery",
+   "path": "Visual Identity",
+   "navigation": "Download & Resources",
+   "visibility": "visible",
+   "nav_visibility": "",
+   "version_id": 95446982,
+   "updated": "2022-02-11T16:48:22.041Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 1,
+   "has_intro": true
+  },
+  {
+   "id": 2269531,
+   "uid": "33755e",
+   "name": "Tag",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446661,
+   "updated": "2022-03-09T12:53:33.103Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "19bff1",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "12b623",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 4,
+   "has_intro": true
+  },
+  {
+   "id": 2269561,
+   "uid": "452864",
+   "name": "Label",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447334,
+   "updated": "2022-03-09T12:35:33.396Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "91eee7",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "7217bf",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 9,
+   "has_intro": true
+  },
+  {
+   "id": 2274158,
+   "uid": "53005d",
+   "name": "Tab",
+   "path": "Navigational",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446811,
+   "updated": "2022-05-02T09:50:42.513Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "59e47b",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "031a1e",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 7,
+   "has_intro": true
+  },
+  {
+   "id": 2285285,
+   "uid": "543765",
+   "name": "Link",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447328,
+   "updated": "2022-03-09T12:36:32.109Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "494f50",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "145efa",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 8,
+   "has_intro": true
+  },
+  {
+   "id": 2286300,
+   "uid": "99d6d2",
+   "name": "Skeleton Loader",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446872,
+   "updated": "2022-03-10T09:47:23.743Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "55208a",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "9205d9",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 1,
+   "has_intro": true
+  },
+  {
+   "id": 2286436,
+   "uid": "941552",
+   "name": "Text input",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446781,
+   "updated": "2022-05-02T09:45:25.556Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "65f8b5",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "782770",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 8,
+   "has_intro": true
+  },
+  {
+   "id": 2286724,
+   "uid": "282111",
+   "name": "Select",
+   "path": "Forms",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446711,
+   "updated": "2022-05-02T09:45:38.424Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "20623c",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "01e11e",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2386715,
+   "uid": "67295d",
+   "name": "Chips",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447320,
+   "updated": "2022-03-10T09:26:26.064Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "124e35",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "76d163",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 5,
+   "has_intro": true
+  },
+  {
+   "id": 2414461,
+   "uid": "84c1bf",
+   "name": "Ripple - Android only",
+   "path": "Indicator & Loading",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446897,
+   "updated": "2022-01-04T12:56:34.116Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2452712,
+   "uid": "7364fd",
+   "name": "Content ",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446577,
+   "updated": "2022-05-24T15:04:47.051Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2452723,
+   "uid": "48a3dc",
+   "name": "Voice & Tone",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446605,
+   "updated": "2022-03-04T14:58:41.472Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "287c9f",
+     "name": "What are voice and tone?",
+     "order": 1
+    },
+    {
+     "uid": "026fe7",
+     "name": "Nuri's voice",
+     "order": 2
+    },
+    {
+     "uid": "66fec8",
+     "name": "Voice guidelines",
+     "order": 3
+    },
+    {
+     "uid": "51a7b1",
+     "name": "Adapting the tone ",
+     "order": 4
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2452724,
+   "uid": "677162",
+   "name": "Accessibility & Inclusion",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446600,
+   "updated": "2022-03-04T17:08:48.958Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "32668c",
+     "name": "Writing for Everyone",
+     "order": 1
+    },
+    {
+     "uid": "582070",
+     "name": "Anti-racist Content",
+     "order": 2
+    },
+    {
+     "uid": "601a72",
+     "name": "Ungendered Content",
+     "order": 3
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2452725,
+   "uid": "962639",
+   "name": "Language & Grammar",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446596,
+   "updated": "2022-06-03T07:48:48.492Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "96b49f",
+     "name": "Basics",
+     "order": 1
+    },
+    {
+     "uid": "66bc8c",
+     "name": "Guidelines",
+     "order": 2
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2452726,
+   "uid": "615bf9",
+   "name": "Words",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446588,
+   "updated": "2022-12-06T09:35:16.385Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "563b06",
+     "name": "Word Choice",
+     "order": 1
+    },
+    {
+     "uid": "71d354",
+     "name": "Translations for (Tricky) Technical Terms",
+     "order": 2
+    }
+   ],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 2454244,
+   "uid": "93361c",
+   "name": "Writing for different channels",
+   "path": "Content ",
+   "navigation": "Content",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446570,
+   "updated": "2022-11-18T12:02:04.572Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "368608",
+     "name": "Customer Support",
+     "order": 1
+    },
+    {
+     "uid": "7776ae",
+     "name": "Community",
+     "order": 2
+    },
+    {
+     "uid": "791aac",
+     "name": "App",
+     "order": 3
+    },
+    {
+     "uid": "042691",
+     "name": "Website",
+     "order": 4
+    },
+    {
+     "uid": "015aa5",
+     "name": "Social Media",
+     "order": 5
+    },
+    {
+     "uid": "445280",
+     "name": "Support Centre",
+     "order": 6
+    },
+    {
+     "uid": "159e05",
+     "name": "Email",
+     "order": 7
+    },
+    {
+     "uid": "856ec2",
+     "name": "Legal",
+     "order": 8
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2469663,
+   "uid": "09833b",
+   "name": "Accordion",
+   "path": "Content Display",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95446649,
+   "updated": "2022-05-02T09:48:30.282Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "712276",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "24540d",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  },
+  {
+   "id": 2610105,
+   "uid": "79bd07",
+   "name": "Choice Chips",
+   "path": "Actions",
+   "navigation": "Product",
+   "visibility": "visible",
+   "nav_visibility": "visible",
+   "version_id": 95447304,
+   "updated": "2022-07-04T10:21:41.777Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "30b9ba",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "670155",
+     "name": "Usage",
+     "order": 2
+    }
+   ],
+   "blocks": 7,
+   "has_intro": true
+  },
+  {
+   "id": 2703701,
+   "uid": "89137e",
+   "name": "Graph",
+   "path": "Data Display",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446478,
+   "updated": "2022-03-10T09:49:12.565Z",
+   "url": "",
+   "tabs": [],
+   "blocks": 0,
+   "has_intro": false
+  },
+  {
+   "id": 2703703,
+   "uid": "02e466",
+   "name": "Chart",
+   "path": "Data Display",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95446475,
+   "updated": "2022-03-10T09:51:01.835Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "827489",
+     "name": "Overview",
+     "order": 1
+    },
+    {
+     "uid": "397acd",
+     "name": "Chart colors",
+     "order": 2
+    },
+    {
+     "uid": "940cee",
+     "name": "Usage",
+     "order": 3
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2936078,
+   "uid": "25738b",
+   "name": "Illustrations",
+   "path": "GUIDELINES",
+   "navigation": "Product",
+   "visibility": "hidden",
+   "nav_visibility": "visible",
+   "version_id": 95447232,
+   "updated": "2022-05-12T08:30:09.167Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "000944",
+     "name": "For Designers",
+     "order": 1
+    },
+    {
+     "uid": "63abcf",
+     "name": "For Developers",
+     "order": 2
+    }
+   ],
+   "blocks": 0,
+   "has_intro": true
+  },
+  {
+   "id": 2961906,
+   "uid": "389806",
+   "name": "Transaction Mail",
+   "path": "Email",
+   "navigation": "Product",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "version_id": 95446470,
+   "updated": "2022-05-03T07:08:23.453Z",
+   "url": "",
+   "tabs": [
+    {
+     "uid": "16cf04",
+     "name": "Components",
+     "order": 1
+    },
+    {
+     "uid": "68ffa8",
+     "name": "Example",
+     "order": 2
+    }
+   ],
+   "blocks": 3,
+   "has_intro": true
+  }
+ ],
+ "pages_without_content": [
+  {
+   "id": 1975138,
+   "path": "Resources",
+   "uid": "45383a",
+   "name": "Resources",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "order": 3,
+   "category_id": 484496,
+   "navigation_id": 71409,
+   "overview": false
+  },
+  {
+   "id": 1511791,
+   "path": "GUIDELINES",
+   "uid": "04b638",
+   "name": "Style",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "order": 5,
+   "category_id": 484494,
+   "navigation_id": 71409,
+   "overview": false
+  },
+  {
+   "id": 1511793,
+   "path": "Company strategy",
+   "uid": "26f9f4",
+   "name": "Company strategy",
+   "visibility": null,
+   "nav_visibility": "hidden",
+   "order": 1,
+   "category_id": 541821,
+   "navigation_id": 71410,
+   "overview": false
+  },
+  {
+   "id": 1511794,
+   "path": "Brand positioning",
+   "uid": "40466e",
+   "name": "Brand positioning",
+   "visibility": null,
+   "nav_visibility": "hidden",
+   "order": 1,
+   "category_id": 541822,
+   "navigation_id": 71410,
+   "overview": false
+  },
+  {
+   "id": 1513099,
+   "path": "Visual Identity",
+   "uid": "3255f0",
+   "name": "Visual Identity",
+   "visibility": null,
+   "nav_visibility": "",
+   "order": 3,
+   "category_id": 542182,
+   "navigation_id": 71413,
+   "overview": false
+  },
+  {
+   "id": 2077666,
+   "path": "Touchpoint",
+   "uid": "61849c",
+   "name": "Touchpoint",
+   "visibility": null,
+   "nav_visibility": "",
+   "order": 1,
+   "category_id": 701717,
+   "navigation_id": 71413,
+   "overview": false
+  },
+  {
+   "id": 1867977,
+   "path": "Imagery",
+   "uid": "209da0",
+   "name": "Imagery",
+   "visibility": null,
+   "nav_visibility": "",
+   "order": 2,
+   "category_id": 644031,
+   "navigation_id": 71411,
+   "overview": false
+  },
+  {
+   "id": 1959151,
+   "path": "Digital Responsibility",
+   "uid": "500b96",
+   "name": "Digital Responsibility",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "order": 1,
+   "category_id": 669354,
+   "navigation_id": 71409,
+   "overview": false
+  },
+  {
+   "id": 2703700,
+   "path": "Data Display",
+   "uid": "586276",
+   "name": "Data Display",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "order": 1,
+   "category_id": 860512,
+   "navigation_id": 71409,
+   "overview": false
+  },
+  {
+   "id": 2961905,
+   "path": "Email",
+   "uid": "195663",
+   "name": "Email",
+   "visibility": null,
+   "nav_visibility": "visible",
+   "order": 1,
+   "category_id": 926039,
+   "navigation_id": 71409,
+   "overview": false
+  }
+ ]
+}

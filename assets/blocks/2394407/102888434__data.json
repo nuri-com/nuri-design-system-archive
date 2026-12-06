@@ -1,0 +1,207 @@
+{
+ "id": "2951:36",
+ "name": "State=pressed, size=L",
+ "type": "COMPONENT",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "2951:37",
+   "name": "Button",
+   "type": "FRAME",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "2951:38",
+     "name": "Archive",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I2951:38;20:3129",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I2951:38;20:3130",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": -3937.25,
+          "y": 1516.25,
+          "width": 22.5,
+          "height": 19.5
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 1.600000023841858,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "2805:1234"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": -3937.25,
+        "y": 1516.25,
+        "width": 22.5,
+        "height": 19.5
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 2.0,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": -3938.0,
+      "y": 1514.0,
+      "width": 24.0,
+      "height": 24.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "layoutAlign": "INHERIT",
+     "layoutGrow": 0.0,
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "2952:1137"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -3950.0,
+    "y": 1502.0,
+    "width": 48.0,
+    "height": 48.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "layoutAlign": "INHERIT",
+   "layoutGrow": 0.0,
+   "clipsContent": false,
+   "background": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.7921568751335144,
+      "g": 0.7843137383460999,
+      "b": 0.7960784435272217,
+      "a": 1.0
+     }
+    }
+   ],
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.7921568751335144,
+      "g": 0.7843137383460999,
+      "b": 0.7960784435272217,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "cornerRadius": 32.0,
+   "rectangleCornerRadii": [
+    32.0,
+    32.0,
+    32.0,
+    32.0
+   ],
+   "strokeWeight": 0.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.7921568751335144,
+    "g": 0.7843137383460999,
+    "b": 0.7960784435272217,
+    "a": 1.0
+   },
+   "styles": {
+    "fills": "2805:1237"
+   },
+   "layoutMode": "HORIZONTAL",
+   "counterAxisSizingMode": "FIXED",
+   "primaryAxisSizingMode": "FIXED",
+   "counterAxisAlignItems": "CENTER",
+   "primaryAxisAlignItems": "CENTER",
+   "effects": []
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": -3950.0,
+  "y": 1502.0,
+  "width": 48.0,
+  "height": 48.0
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": false,
+ "background": [],
+ "fills": [],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "layoutMode": "VERTICAL",
+ "itemSpacing": 4.0,
+ "counterAxisAlignItems": "CENTER",
+ "effects": []
+}

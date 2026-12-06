@@ -1,0 +1,2088 @@
+{
+ "id": "807:32663",
+ "name": "Anatomy - Input",
+ "type": "FRAME",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "807:32675",
+   "name": "Rectangle 1",
+   "type": "RECTANGLE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -401.0,
+    "y": -449.0,
+    "width": 475.0,
+    "height": 250.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.9411764740943909,
+      "g": 0.9411764740943909,
+      "b": 0.9411764740943909,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 20.0,
+   "strokeAlign": "INSIDE",
+   "styles": {
+    "fill": "405:2701"
+   },
+   "effects": []
+  },
+  {
+   "id": "808:31729",
+   "name": "input",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I808:31729;4399:3376",
+     "name": "Frame",
+     "type": "FRAME",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I808:31729;303:1219",
+       "name": "Frame",
+       "type": "FRAME",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I808:31729;4399:3375",
+         "name": "Input",
+         "type": "FRAME",
+         "blendMode": "PASS_THROUGH",
+         "children": [
+          {
+           "id": "I808:31729;303:1218",
+           "name": "Title",
+           "type": "TEXT",
+           "blendMode": "PASS_THROUGH",
+           "absoluteBoundingBox": {
+            "x": -308.0,
+            "y": -348.0,
+            "width": 255.0,
+            "height": 18.0
+           },
+           "constraints": {
+            "vertical": "TOP",
+            "horizontal": "LEFT"
+           },
+           "layoutAlign": "STRETCH",
+           "layoutGrow": 0.0,
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": {
+              "r": 0.46666666865348816,
+              "g": 0.32549020648002625,
+              "b": 0.7764706015586853,
+              "a": 1.0
+             }
+            }
+           ],
+           "strokes": [],
+           "strokeWeight": 0.0,
+           "strokeAlign": "CENTER",
+           "styles": {
+            "fill": "808:31305",
+            "text": "1319:57962"
+           },
+           "effects": [],
+           "characters": "Title",
+           "style": {
+            "fontFamily": "Inter",
+            "fontPostScriptName": "Inter-Medium",
+            "fontWeight": 500,
+            "fontSize": 12.0,
+            "textAlignHorizontal": "LEFT",
+            "textAlignVertical": "TOP",
+            "letterSpacing": 0.0,
+            "lineHeightPx": 18.599998474121094,
+            "lineHeightPercent": 132.26666259765625,
+            "lineHeightPercentFontSize": 155.0,
+            "lineHeightUnit": "FONT_SIZE_%"
+           },
+           "layoutVersion": 3,
+           "characterStyleOverrides": [],
+           "styleOverrideTable": {},
+           "lineTypes": [
+            "NONE"
+           ],
+           "lineIndentations": [
+            0
+           ]
+          },
+          {
+           "id": "I808:31729;303:1221",
+           "name": "Value",
+           "type": "TEXT",
+           "blendMode": "PASS_THROUGH",
+           "absoluteBoundingBox": {
+            "x": -308.0,
+            "y": -330.0,
+            "width": 255.0,
+            "height": 19.0
+           },
+           "constraints": {
+            "vertical": "TOP",
+            "horizontal": "LEFT"
+           },
+           "layoutAlign": "STRETCH",
+           "layoutGrow": 0.0,
+           "fills": [
+            {
+             "blendMode": "NORMAL",
+             "type": "SOLID",
+             "color": {
+              "r": 0.1725490242242813,
+              "g": 0.13725490868091583,
+              "b": 0.18039216101169586,
+              "a": 1.0
+             }
+            }
+           ],
+           "strokes": [],
+           "strokeWeight": 0.0,
+           "strokeAlign": "CENTER",
+           "styles": {
+            "fill": "405:2200"
+           },
+           "effects": [],
+           "characters": "Value",
+           "style": {
+            "fontFamily": "Inter",
+            "fontPostScriptName": null,
+            "fontWeight": 400,
+            "textAutoResize": "HEIGHT",
+            "fontSize": 16.0,
+            "textAlignHorizontal": "LEFT",
+            "textAlignVertical": "TOP",
+            "letterSpacing": 0.0,
+            "lineHeightPx": 18.75,
+            "lineHeightPercent": 100.0,
+            "lineHeightUnit": "INTRINSIC_%"
+           },
+           "layoutVersion": 3,
+           "characterStyleOverrides": [],
+           "styleOverrideTable": {},
+           "lineTypes": [
+            "NONE"
+           ],
+           "lineIndentations": [
+            0
+           ]
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": -308.0,
+          "y": -348.0,
+          "width": 255.0,
+          "height": 37.0
+         },
+         "constraints": {
+          "vertical": "TOP",
+          "horizontal": "LEFT"
+         },
+         "layoutAlign": "INHERIT",
+         "layoutGrow": 1.0,
+         "clipsContent": false,
+         "background": [],
+         "fills": [],
+         "strokes": [],
+         "strokeWeight": 1.0,
+         "strokeAlign": "INSIDE",
+         "backgroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+         },
+         "layoutMode": "VERTICAL",
+         "counterAxisSizingMode": "FIXED",
+         "effects": []
+        },
+        {
+         "id": "I808:31729;303:1224",
+         "name": "Show",
+         "type": "INSTANCE",
+         "blendMode": "PASS_THROUGH",
+         "children": [
+          {
+           "id": "I808:31729;303:1224;20:2789",
+           "name": "Group",
+           "type": "GROUP",
+           "blendMode": "PASS_THROUGH",
+           "children": [
+            {
+             "id": "I808:31729;303:1224;20:2790",
+             "name": "Vector",
+             "type": "VECTOR",
+             "blendMode": "PASS_THROUGH",
+             "absoluteBoundingBox": {
+              "x": -34.0,
+              "y": -334.75,
+              "width": 18.0,
+              "height": 10.7996826171875
+             },
+             "constraints": {
+              "vertical": "SCALE",
+              "horizontal": "SCALE"
+             },
+             "fills": [],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": {
+                "r": 0.1725490242242813,
+                "g": 0.13725490868091583,
+                "b": 0.18039216101169586,
+                "a": 1.0
+               }
+              }
+             ],
+             "strokeWeight": 1.600000023841858,
+             "strokeAlign": "CENTER",
+             "strokeCap": "ROUND",
+             "strokeJoin": "ROUND",
+             "styles": {
+              "stroke": "646:12397"
+             },
+             "effects": []
+            },
+            {
+             "id": "I808:31729;303:1224;20:2791",
+             "name": "Vector",
+             "type": "VECTOR",
+             "blendMode": "PASS_THROUGH",
+             "absoluteBoundingBox": {
+              "x": -28.001245498657227,
+              "y": -332.3506164550781,
+              "width": 6.00007438659668,
+              "height": 6.00006103515625
+             },
+             "constraints": {
+              "vertical": "SCALE",
+              "horizontal": "SCALE"
+             },
+             "fills": [],
+             "strokes": [
+              {
+               "blendMode": "NORMAL",
+               "type": "SOLID",
+               "color": {
+                "r": 0.1725490242242813,
+                "g": 0.13725490868091583,
+                "b": 0.18039216101169586,
+                "a": 1.0
+               }
+              }
+             ],
+             "strokeWeight": 1.600000023841858,
+             "strokeAlign": "CENTER",
+             "strokeCap": "ROUND",
+             "strokeJoin": "ROUND",
+             "styles": {
+              "stroke": "219:651"
+             },
+             "effects": []
+            }
+           ],
+           "absoluteBoundingBox": {
+            "x": -34.0,
+            "y": -334.75,
+            "width": 18.0,
+            "height": 10.7996826171875
+           },
+           "preserveRatio": true,
+           "constraints": {
+            "vertical": "SCALE",
+            "horizontal": "SCALE"
+           },
+           "clipsContent": false,
+           "background": [],
+           "fills": [],
+           "strokes": [],
+           "strokeWeight": 1.3333333730697632,
+           "strokeAlign": "INSIDE",
+           "backgroundColor": {
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0,
+            "a": 0.0
+           },
+           "effects": []
+          }
+         ],
+         "absoluteBoundingBox": {
+          "x": -37.0,
+          "y": -341.5,
+          "width": 24.0,
+          "height": 24.0
+         },
+         "constraints": {
+          "vertical": "TOP",
+          "horizontal": "LEFT"
+         },
+         "layoutAlign": "INHERIT",
+         "layoutGrow": 0.0,
+         "clipsContent": true,
+         "background": [
+          {
+           "blendMode": "NORMAL",
+           "visible": false,
+           "type": "SOLID",
+           "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+           }
+          }
+         ],
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "visible": false,
+           "type": "SOLID",
+           "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokes": [],
+         "strokeWeight": 1.0,
+         "strokeAlign": "INSIDE",
+         "backgroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+         },
+         "effects": [],
+         "componentId": "515:11498"
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": -324.0,
+        "y": -356.0,
+        "width": 327.0,
+        "height": 53.0
+       },
+       "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+       },
+       "layoutAlign": "INHERIT",
+       "layoutGrow": 0.0,
+       "clipsContent": false,
+       "background": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "cornerRadius": 4.0,
+       "rectangleCornerRadii": [
+        4.0,
+        4.0,
+        0.0,
+        0.0
+       ],
+       "strokeWeight": 1.0,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+       },
+       "styles": {
+        "fills": "1205:55235"
+       },
+       "layoutMode": "HORIZONTAL",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisAlignItems": "CENTER",
+       "paddingLeft": 16.0,
+       "paddingRight": 16.0,
+       "paddingTop": 8.0,
+       "paddingBottom": 8.0,
+       "effects": []
+      },
+      {
+       "id": "I808:31729;4399:3377",
+       "name": "Indicator",
+       "type": "RECTANGLE",
+       "blendMode": "PASS_THROUGH",
+       "absoluteBoundingBox": {
+        "x": -324.0,
+        "y": -303.0,
+        "width": 327.0,
+        "height": 1.0
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "CENTER"
+       },
+       "layoutAlign": "STRETCH",
+       "layoutGrow": 0.0,
+       "fills": [
+        {
+         "blendMode": "NORMAL",
+         "type": "SOLID",
+         "color": {
+          "r": 0.46666666865348816,
+          "g": 0.32549020648002625,
+          "b": 0.7764706015586853,
+          "a": 1.0
+         }
+        }
+       ],
+       "strokes": [],
+       "strokeWeight": 0.0,
+       "strokeAlign": "CENTER",
+       "styles": {
+        "fill": "808:31305"
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": -324.0,
+      "y": -356.0,
+      "width": 327.0,
+      "height": 54.0
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "layoutAlign": "INHERIT",
+     "layoutGrow": 0.0,
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "layoutMode": "VERTICAL",
+     "effects": []
+    },
+    {
+     "id": "I808:31729;303:1225",
+     "name": "Description",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -324.0,
+      "y": -296.0,
+      "width": 327.0,
+      "height": 19.0
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "layoutAlign": "STRETCH",
+     "layoutGrow": 0.0,
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.4274509847164154,
+        "g": 0.4274509847164154,
+        "b": 0.5254902243614197,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 0.0,
+     "strokeAlign": "CENTER",
+     "styles": {
+      "fill": "462:5131",
+      "text": "1319:56803"
+     },
+     "effects": [],
+     "characters": "Description",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontWeight": 400,
+      "textAutoResize": "HEIGHT",
+      "fontSize": 12.0,
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 18.599998474121094,
+      "lineHeightPercent": 132.26666259765625,
+      "lineHeightPercentFontSize": 155.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -324.0,
+    "y": -356.0,
+    "width": 327.0,
+    "height": 79.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "layoutMode": "VERTICAL",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 6.0,
+   "exportSettings": [
+    {
+     "suffix": "",
+     "format": "PNG",
+     "constraint": {
+      "type": "SCALE",
+      "value": 1.0
+     }
+    }
+   ],
+   "effects": [],
+   "componentId": "1319:57980"
+  },
+  {
+   "id": "807:32665",
+   "name": "Line 8",
+   "type": "LINE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -8.0,
+    "y": -330.0,
+    "width": 33.0,
+    "height": 0.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "807:32666",
+   "name": "Line 9",
+   "type": "VECTOR",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 6.0,
+    "y": -302.5,
+    "width": 19.0,
+    "height": 0.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "807:32667",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I807:32667;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 25.0,
+      "y": -343.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I807:32667;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 25.0,
+      "y": -343.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "5",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 25.0,
+    "y": -343.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "807:32668",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I807:32668;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 25.0,
+      "y": -316.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I807:32668;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 25.0,
+      "y": -316.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "6",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 25.0,
+    "y": -316.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "807:32671",
+   "name": "Line 6",
+   "type": "LINE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -346.0,
+    "y": -321.0,
+    "width": 33.0,
+    "height": 0.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "809:31392",
+   "name": "Line 10",
+   "type": "LINE",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -346.0,
+    "y": -343.0,
+    "width": 33.0,
+    "height": 0.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "812:31509",
+   "name": "Line 11",
+   "type": "VECTOR",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -306.5,
+    "y": -388.0,
+    "width": 0.0,
+    "height": 32.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "807:32672",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I807:32672;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -334.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I807:32672;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -334.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "3",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -371.0,
+    "y": -334.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "809:31393",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I809:31393;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -356.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I809:31393;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -356.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "2",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -371.0,
+    "y": -356.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "812:31510",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I812:31510;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -320.0,
+      "y": -414.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I812:31510;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -320.0,
+      "y": -414.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "1",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -320.0,
+    "y": -414.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "807:32673",
+   "name": "Line 7",
+   "type": "VECTOR",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": -346.0,
+    "y": -285.5,
+    "width": 19.0,
+    "height": 0.0
+   },
+   "preserveRatio": true,
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [],
+   "strokes": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokeWeight": 1.0,
+   "strokeAlign": "CENTER",
+   "styles": {
+    "stroke": "82:284"
+   },
+   "effects": []
+  },
+  {
+   "id": "807:32674",
+   "name": "Dot Number",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I807:32674;706:12089",
+     "name": "Ellipse 1",
+     "type": "ELLIPSE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -299.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.9372549057006836,
+        "g": 0.9176470637321472,
+        "b": 1.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "405:2210"
+     },
+     "effects": [],
+     "arcData": {
+      "startingAngle": 0.0,
+      "endingAngle": 6.2831854820251465,
+      "innerRadius": 0.0
+     }
+    },
+    {
+     "id": "I807:32674;706:12092",
+     "name": "1",
+     "type": "TEXT",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": -371.0,
+      "y": -299.0,
+      "width": 25.0,
+      "height": 25.0
+     },
+     "constraints": {
+      "vertical": "SCALE",
+      "horizontal": "SCALE"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "OUTSIDE",
+     "styles": {
+      "fill": "82:284",
+      "text": "405:2205"
+     },
+     "effects": [],
+     "characters": "4",
+     "style": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontWeight": 500,
+      "fontSize": 14.0,
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "letterSpacing": 0.0,
+      "lineHeightPx": 19.600000381469727,
+      "lineHeightPercent": 119.46666717529297,
+      "lineHeightPercentFontSize": 140.0,
+      "lineHeightUnit": "FONT_SIZE_%"
+     },
+     "layoutVersion": 3,
+     "characterStyleOverrides": [],
+     "styleOverrideTable": {},
+     "lineTypes": [
+      "NONE"
+     ],
+     "lineIndentations": [
+      0
+     ]
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -371.0,
+    "y": -299.0,
+    "width": 25.0,
+    "height": 25.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": [],
+   "componentId": "706:12117"
+  },
+  {
+   "id": "807:32676",
+   "name": "Container",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -388.0,
+    "width": 234.0,
+    "height": 21.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": "Container",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "CENTER",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "ORDERED"
+   ],
+   "lineIndentations": [
+    1
+   ]
+  },
+  {
+   "id": "807:32677",
+   "name": "Anatomy - Text input",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -420.0,
+    "width": 163.0,
+    "height": 22.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2206"
+   },
+   "effects": [],
+   "characters": "Anatomy - Text input",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-SemiBold",
+    "fontWeight": 400,
+    "textAutoResize": "WIDTH_AND_HEIGHT",
+    "fontSize": 16.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 22.399999618530273,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE"
+   ],
+   "lineIndentations": [
+    0
+   ]
+  },
+  {
+   "id": "807:32678",
+   "name": "3. Input text - Regular 16px",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -336.0,
+    "width": 273.0,
+    "height": 21.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": " 3. Input text - Regular 16px",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE"
+   ],
+   "lineIndentations": [
+    0
+   ]
+  },
+  {
+   "id": "813:31515",
+   "name": "2. Label text - Medium 12px",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -362.0,
+    "width": 273.0,
+    "height": 21.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": " 2. Label text - Medium 12px",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE"
+   ],
+   "lineIndentations": [
+    0
+   ]
+  },
+  {
+   "id": "807:32679",
+   "name": "4. Helper text / Error text (optional) - Paragraph/P12 Small",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -310.0,
+    "width": 273.0,
+    "height": 40.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": " 4. Helper text / Error text (optional)\n - Paragraph/P12 Small",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "textAutoResize": "HEIGHT",
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE",
+    "NONE"
+   ],
+   "lineIndentations": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "807:32680",
+   "name": "5. Trailing icon (optional)",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -265.0,
+    "width": 273.0,
+    "height": 21.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": " 5. Trailing icon (optional)",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE"
+   ],
+   "lineIndentations": [
+    0
+   ]
+  },
+  {
+   "id": "807:32681",
+   "name": "6. Activation indicator",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 102.0,
+    "y": -239.0,
+    "width": 273.0,
+    "height": 20.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "styles": {
+    "fill": "82:284",
+    "text": "405:2205"
+   },
+   "effects": [],
+   "characters": " 6. Activation indicator",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Medium",
+    "fontWeight": 500,
+    "textAutoResize": "HEIGHT",
+    "fontSize": 14.0,
+    "textAlignHorizontal": "LEFT",
+    "textAlignVertical": "TOP",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 19.600000381469727,
+    "lineHeightPercent": 119.46666717529297,
+    "lineHeightPercentFontSize": 140.0,
+    "lineHeightUnit": "FONT_SIZE_%"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {},
+   "lineTypes": [
+    "NONE"
+   ],
+   "lineIndentations": [
+    0
+   ]
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": -401.0,
+  "y": -449.0,
+  "width": 802.0,
+  "height": 250.0
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": true,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "styles": {
+  "fills": "82:273"
+ },
+ "effects": []
+}

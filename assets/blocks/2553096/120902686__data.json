@@ -1,0 +1,627 @@
+{
+ "id": "551:11258",
+ "name": "Frame 56",
+ "type": "FRAME",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "540:7789",
+   "name": "Group 529",
+   "type": "GROUP",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "540:7790",
+     "name": "Rectangle 39",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 35377.33984375,
+      "y": 9881.0751953125,
+      "width": 2173.85205078125,
+      "height": 4462.98388671875
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8313725590705872,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "218:647"
+     },
+     "effects": []
+    },
+    {
+     "id": "540:7791",
+     "name": "Rectangle 40",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 37666.46875,
+      "y": 9881.07421875,
+      "width": 2173.85205078125,
+      "height": 2173.85205078125
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8313725590705872,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "218:647"
+     },
+     "effects": []
+    },
+    {
+     "id": "540:7792",
+     "name": "Rectangle 41",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 37666.46875,
+      "y": 12170.2109375,
+      "width": 2173.85205078125,
+      "height": 2173.85205078125
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "SOLID",
+       "color": {
+        "r": 0.8313725590705872,
+        "g": 0.8235294222831726,
+        "b": 0.8235294222831726,
+        "a": 1.0
+       }
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 16.468576431274414,
+     "strokeAlign": "INSIDE",
+     "styles": {
+      "fill": "218:647"
+     },
+     "effects": []
+    },
+    {
+     "id": "540:7793",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7793;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7793;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 37230.0546875,
+          "y": 10021.0419921875,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 37230.0546875,
+        "y": 10021.0419921875,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 37221.8203125,
+      "y": 10012.82421875,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    },
+    {
+     "id": "540:7794",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7794;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7794;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 39502.71875,
+          "y": 12310.19140625,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 39502.71875,
+        "y": 12310.19140625,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 39494.484375,
+      "y": 12301.95703125,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    },
+    {
+     "id": "540:7795",
+     "name": "Screenshot 2021-09-15 at 19.41 2",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 35377.33984375,
+      "y": 10786.845703125,
+      "width": 2173.85205078125,
+      "height": 2832.59521484375
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "IMAGE",
+       "scaleMode": "STRETCH",
+       "imageRef": "5f627c313ec7efcf30460deed31070f7f8f13f1f",
+       "imageTransform": [
+        [
+         0.41558220982551575,
+         0.0,
+         0.03815815970301628
+        ],
+        [
+         0.0,
+         0.7273880839347839,
+         0.23329105973243713
+        ]
+       ]
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 18.883968353271484,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7796",
+     "name": "Screenshot 2021-09-15 at 19.41 3",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 38012.3125,
+      "y": 12566.6044921875,
+      "width": 1482.171875,
+      "height": 1378.7645263671875
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "IMAGE",
+       "scaleMode": "STRETCH",
+       "imageRef": "5f627c313ec7efcf30460deed31070f7f8f13f1f",
+       "imageTransform": [
+        [
+         0.31046929955482483,
+         0.0,
+         0.5812274217605591
+        ],
+        [
+         0.0,
+         0.38794031739234924,
+         0.5484925508499146
+        ]
+       ]
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 17.234554290771484,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7797",
+     "name": "Screenshot 2021-09-15 at 19.41 1",
+     "type": "RECTANGLE",
+     "blendMode": "PASS_THROUGH",
+     "absoluteBoundingBox": {
+      "x": 37962.90625,
+      "y": 10193.978515625,
+      "width": 1566.0467529296875,
+      "height": 1548.046142578125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "IMAGE",
+       "scaleMode": "STRETCH",
+       "imageRef": "5f627c313ec7efcf30460deed31070f7f8f13f1f",
+       "imageTransform": [
+        [
+         0.3140794038772583,
+         0.0,
+         0.6101083159446716
+        ],
+        [
+         0.0,
+         0.4170358180999756,
+         0.06356717646121979
+        ]
+       ]
+      }
+     ],
+     "strokes": [],
+     "strokeWeight": 18.00053596496582,
+     "strokeAlign": "INSIDE",
+     "effects": []
+    },
+    {
+     "id": "540:7798",
+     "name": "Failed Circle",
+     "type": "INSTANCE",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I540:7798;20:3134",
+       "name": "Group",
+       "type": "GROUP",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I540:7798;20:3135",
+         "name": "Vector",
+         "type": "VECTOR",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": 39502.71875,
+          "y": 10021.0419921875,
+          "width": 247.02862548828125,
+          "height": 247.02862548828125
+         },
+         "constraints": {
+          "vertical": "SCALE",
+          "horizontal": "SCALE"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 13.174860000610352,
+         "strokeAlign": "CENTER",
+         "strokeCap": "ROUND",
+         "strokeJoin": "ROUND",
+         "styles": {
+          "stroke": "219:651"
+         },
+         "effects": []
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": 39502.71875,
+        "y": 10021.0419921875,
+        "width": 247.02862548828125,
+        "height": 247.02862548828125
+       },
+       "constraints": {
+        "vertical": "SCALE",
+        "horizontal": "SCALE"
+       },
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 10.979049682617188,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": 39494.484375,
+      "y": 10012.82421875,
+      "width": 263.4971923828125,
+      "height": 263.4971923828125
+     },
+     "preserveRatio": true,
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "effects": [],
+     "componentId": "515:11600"
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": 35377.33984375,
+    "y": 9881.07421875,
+    "width": 4462.982421875,
+    "height": 4462.98828125
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": false,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "strokeWeight": 16.468576431274414,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "effects": []
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": 35377.33984375,
+  "y": 9881.07421875,
+  "width": 4462.982421875,
+  "height": 4462.98828125
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": false,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "visible": false,
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "exportSettings": [
+  {
+   "suffix": "",
+   "format": "PNG",
+   "constraint": {
+    "type": "SCALE",
+    "value": 1.0
+   }
+  }
+ ],
+ "effects": []
+}

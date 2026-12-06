@@ -1,0 +1,348 @@
+{
+ "id": "1233:56291",
+ "name": "DO 1 Radiobutton",
+ "type": "FRAME",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "1233:56292",
+   "name": "DONT 1 Checkbox",
+   "type": "INSTANCE",
+   "blendMode": "PASS_THROUGH",
+   "children": [
+    {
+     "id": "I1233:56292;32:7935",
+     "name": "Frame 1",
+     "type": "FRAME",
+     "blendMode": "PASS_THROUGH",
+     "children": [
+      {
+       "id": "I1233:56292;32:17854",
+       "name": "Radio",
+       "type": "INSTANCE",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I1233:56292;32:17854;32:17842",
+         "name": "Ellipse 1",
+         "type": "ELLIPSE",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": -354.0,
+          "y": 1159.0,
+          "width": 24.0,
+          "height": 24.0
+         },
+         "preserveRatio": true,
+         "constraints": {
+          "vertical": "TOP",
+          "horizontal": "LEFT"
+         },
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokes": [],
+         "strokeWeight": 2.6666667461395264,
+         "strokeAlign": "INSIDE",
+         "styles": {
+          "fill": "1205:55235"
+         },
+         "effects": [],
+         "arcData": {
+          "startingAngle": 0.0,
+          "endingAngle": 6.2831854820251465,
+          "innerRadius": 0.0
+         }
+        },
+        {
+         "id": "I1233:56292;32:17854;32:17843",
+         "name": "Ellipse 2",
+         "type": "ELLIPSE",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": -354.0,
+          "y": 1159.0,
+          "width": 24.0,
+          "height": 24.0
+         },
+         "preserveRatio": true,
+         "constraints": {
+          "vertical": "TOP",
+          "horizontal": "LEFT"
+         },
+         "fills": [],
+         "strokes": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.7450980544090271,
+            "g": 0.6666666865348816,
+            "b": 1.0,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokeWeight": 2.6666667461395264,
+         "strokeAlign": "INSIDE",
+         "styles": {
+          "stroke": "1205:55234"
+         },
+         "effects": [],
+         "arcData": {
+          "startingAngle": 0.0,
+          "endingAngle": 6.2831854820251465,
+          "innerRadius": 0.0
+         }
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": -358.0,
+        "y": 1155.0,
+        "width": 32.0,
+        "height": 32.0
+       },
+       "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+       },
+       "layoutAlign": "INHERIT",
+       "layoutGrow": 0.0,
+       "clipsContent": true,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 1.3333333730697632,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "effects": [],
+       "transitionNodeID": "1319:57673",
+       "transitionDuration": 300.0,
+       "transitionEasing": "EASE_OUT",
+       "componentId": "1319:57671"
+      },
+      {
+       "id": "I1233:56292;4917:2791",
+       "name": "Text",
+       "type": "FRAME",
+       "blendMode": "PASS_THROUGH",
+       "children": [
+        {
+         "id": "I1233:56292;32:7937",
+         "name": "Label",
+         "type": "TEXT",
+         "blendMode": "PASS_THROUGH",
+         "absoluteBoundingBox": {
+          "x": -318.0,
+          "y": 1161.0,
+          "width": 618.0,
+          "height": 20.0
+         },
+         "constraints": {
+          "vertical": "CENTER",
+          "horizontal": "CENTER"
+         },
+         "layoutAlign": "INHERIT",
+         "layoutGrow": 0.0,
+         "fills": [
+          {
+           "blendMode": "NORMAL",
+           "type": "SOLID",
+           "color": {
+            "r": 0.1725490242242813,
+            "g": 0.13725490868091583,
+            "b": 0.18039216101169586,
+            "a": 1.0
+           }
+          }
+         ],
+         "strokes": [],
+         "strokeWeight": 1.0,
+         "strokeAlign": "OUTSIDE",
+         "styles": {
+          "fill": "405:2200",
+          "text": "1319:56764"
+         },
+         "effects": [],
+         "characters": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.",
+         "style": {
+          "fontFamily": "Inter",
+          "fontPostScriptName": "Inter-Medium",
+          "fontWeight": 500,
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "fontSize": 14.0,
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "CENTER",
+          "letterSpacing": 0.0,
+          "lineHeightPx": 19.600000381469727,
+          "lineHeightPercent": 119.46666717529297,
+          "lineHeightPercentFontSize": 140.0,
+          "lineHeightUnit": "FONT_SIZE_%"
+         },
+         "layoutVersion": 3,
+         "characterStyleOverrides": [],
+         "styleOverrideTable": {},
+         "lineTypes": [
+          "NONE"
+         ],
+         "lineIndentations": [
+          0
+         ]
+        }
+       ],
+       "absoluteBoundingBox": {
+        "x": -318.0,
+        "y": 1155.0,
+        "width": 236.0,
+        "height": 26.0
+       },
+       "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+       },
+       "layoutAlign": "INHERIT",
+       "layoutGrow": 1.0,
+       "clipsContent": false,
+       "background": [],
+       "fills": [],
+       "strokes": [],
+       "strokeWeight": 1.0,
+       "strokeAlign": "INSIDE",
+       "backgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "paddingTop": 6.0,
+       "effects": []
+      }
+     ],
+     "absoluteBoundingBox": {
+      "x": -358.0,
+      "y": 1155.0,
+      "width": 276.0,
+      "height": 32.0
+     },
+     "constraints": {
+      "vertical": "TOP",
+      "horizontal": "LEFT"
+     },
+     "layoutAlign": "STRETCH",
+     "layoutGrow": 0.0,
+     "clipsContent": false,
+     "background": [],
+     "fills": [],
+     "strokes": [],
+     "strokeWeight": 1.0,
+     "strokeAlign": "INSIDE",
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "layoutMode": "HORIZONTAL",
+     "itemSpacing": 8.0,
+     "primaryAxisSizingMode": "FIXED",
+     "effects": []
+    }
+   ],
+   "absoluteBoundingBox": {
+    "x": -370.0,
+    "y": 1147.0,
+    "width": 300.0,
+    "height": 48.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "clipsContent": true,
+   "background": [],
+   "fills": [],
+   "strokes": [],
+   "cornerRadius": 8.0,
+   "strokeWeight": 1.0,
+   "strokeAlign": "INSIDE",
+   "backgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "layoutMode": "VERTICAL",
+   "counterAxisSizingMode": "FIXED",
+   "paddingLeft": 12.0,
+   "paddingRight": 12.0,
+   "paddingTop": 8.0,
+   "paddingBottom": 8.0,
+   "effects": [],
+   "transitionNodeID": "1319:57689",
+   "transitionDuration": 300.0,
+   "transitionEasing": "EASE_OUT",
+   "componentId": "1319:57685"
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": -401.0,
+  "y": 1127.0,
+  "width": 361.0,
+  "height": 122.0
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": true,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "effects": []
+}

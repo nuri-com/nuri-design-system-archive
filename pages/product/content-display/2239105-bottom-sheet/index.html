@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bottom Sheet · Nuri Design System</title>
+<link rel="stylesheet" href="../../../../site.css">
+</head>
+<body>
+<header class="site"><div class="in">
+<b>Nuri Design System</b>
+<nav>
+<a href="../../../../index.html">Home</a>
+<a href="../../../../files.html">All files</a>
+<a href="../../../../raw/pages.json">pages.json</a>
+<a href="../../../../raw/blocks.json">blocks.json</a>
+<a href="../../../../assets_manifest.json">asset manifest</a>
+<a href="https://github.com/nuri-com/nuri-design-system-archive">GitHub</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../../../../index.html">Home</a> / Product / Content Display</p><h1>Bottom Sheet</h1><p class="meta">page id <code>2239105</code> &middot; last updated 2022-05-02T09:46:32.548Z &middot; <a href="../../../../render/product/content-display/2239105-bottom-sheet/page.pdf">PDF</a> &middot; <a href="../../../../render/product/content-display/2239105-bottom-sheet/page.png">PNG</a> &middot; <a href="../../../../render/product/content-display/2239105-bottom-sheet/page-2.png">PNG-2</a> &middot; <a href="../../../../pages/product/content-display/2239105-bottom-sheet/index.md">markdown</a> &middot; <a href="../../../../pages-raw/2239105-bottom-sheet.md">raw delta</a></p><ul>
+<li>page id: <code>2239105</code></li>
+<li>navigation: Product / Content Display</li>
+<li>last updated: 2022-05-02T09:46:32.548Z</li>
+<li>version id: 95446680</li>
+</ul>
+<h1>Usage</h1>
+<h2>Size and Padding</h2>
+<h3>Scaling</h3>
+<p>On mobile devices, bottom sheets extend across the width of a screen and are elevated above the primary content. </p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=733:13415">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/fb606d0c91bb528e0d531051914bfbde29b43753b311219ba5e7acb90648cc70.png" /></p>
+<p><strong>Size and Padding - Bottom Sheet</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 802 px; H: 476 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<h3>Behaviour</h3>
+<p><strong>Elevation and scrim</strong></p>
+<p>Modal bottom sheets have a default elevation of 16dp. This elevation allows them to appear over most UI elements and allows them to be pulled up in front of the entire UI to display more options.</p>
+<p>A modal bottom sheet causes all content and UI elements behind it to display a scrim, which indicates that they will not respond to user interaction. Tapping the scrim dismisses both the modal bottom sheet and scrim from view.</p>
+<h3><strong>Visibility</strong></h3>
+<p>To provide initial access to its top actions, the initial vertical position of modal bottom sheets is capped at 50% of the screen height.</p>
+<p>Modal bottom sheets whose contents exceed 50% of the screen height can then be pulled across the full screen, scrolling internally to access their remaining items.</p>
+<table>
+<thead>
+<tr>
+<th>Sheet height</th>
+<th>Visibility and behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Under 50% of screen height</td>
+<td>Visible at full height</td>
+</tr>
+<tr>
+<td>50 to 100% of screen height</td>
+<td>Partially visibility at 50% of the screen height. On scroll or surface tap, reveal full sheet.</td>
+</tr>
+<tr>
+<td>Greater than or equal to 100% of screen height</td>
+<td>Partially visible at 50% of the screen height. On scroll or container tap, move to the top of screen and scroll contents internally. Add internal action to close.</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Control</strong></h3>
+<p>Modal bottom sheets appear when triggered by a user action, such as tapping a button or an overflow icon. They can be dismissed by:</p>
+<ul>
+<li>Tapping a menu item or action within the bottom sheet</li>
+<li>Tapping the scrim</li>
+<li>Swiping the sheet down</li>
+<li>Using a close affordance within the bottom sheet’s top app bar, if available</li>
+</ul>
+<hr />
+<h3>Rules</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Rule</th>
+<th style="text-align: left;">Image</th>
+<th style="text-align: left;">Caption</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Do</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/a6c6bb6bffde70e3cecdc7a5ee5a45f7e3f563d3f872d7ce5bae631cdb4ca624.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Component "Detail / Item" have a white background</td>
+</tr>
+<tr>
+<td style="text-align: left;">Don't</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/75311124ee29f7cc486771892a9edba8f3cf30a534ed785474c5965e147ff2c7.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Do not mix components</td>
+</tr>
+<tr>
+<td style="text-align: left;">- Do not place standart list element on white background</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Do</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/8abd66c0acf47214e571a78ae487ddc910977afeb7ba08bba510d55af393b883.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Links are marked with a arrow icon</td>
+</tr>
+<tr>
+<td style="text-align: left;">Don't</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/669dc49057532ef885bc17be5c4e43aae85604fbc19848032e4677416a66c6c1.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Do not show links without icon</td>
+</tr>
+<tr>
+<td style="text-align: left;">Do</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/70f30cc71700b67d2a613b80e746839c4b9ede0a3718e6bdaaccb6fdabe7dd7c.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Stick with the font colors from the component</td>
+</tr>
+<tr>
+<td style="text-align: left;">Don't</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/2f596842ff9e830b63a845cfa88528ba30ccd9965712fee7183c9ec0cfe14a49.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Do not choose other colors for the font</td>
+</tr>
+<tr>
+<td style="text-align: left;">Do</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/51b71f7dd69d31d7cdf68da69a84371c6579187ced321e4b8f83b1ac21ef30f1.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Stick with the font size from the components</td>
+</tr>
+<tr>
+<td style="text-align: left;">Don't</td>
+<td style="text-align: left;"><img alt="" src="../../../../assets/mcp/5a6eb455e0e09ee1f766f9aeea14453f914fee689c7f365522271178349427e5.png" /></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">- Do not enlarge the font size. Keep it simple</td>
+</tr>
+<tr>
+<td style="text-align: left;">---</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<h1>Overview</h1>
+<h2>Introduction</h2>
+<p>Bottom sheets present a set of choices while blocking interaction with the rest of the screen. They are an alternative to inline menus and simple dialogues on mobile, providing additional room for content, iconography, and actions.</p>
+<h2>Anatomy</h2>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=733:13395">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/4b9eb510b331b2fb10e4b702569f1e3ae6e32f318323f75f3de390268282d012.png" /></p>
+<p><strong>Anatomy - Bottom Sheet</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 802 px; H: 434 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Bottom sheet element</h3>
+<p>Bottom sheets can be built out of the following elements: </p>
+<ul>
+<li><strong>Titel</strong></li>
+<li><strong>List</strong> <strong>element</strong></li>
+<li>Icon left </li>
+<li>Text (mandatory)</li>
+<li>Subline </li>
+<li>Link icon </li>
+<li><strong>1-2 Button</strong></li>
+</ul>
+<hr />
+<h3>Example list elements</h3>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=737:14761">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/6a511959f038cc1edd65893d05bb68b315eef42a5fd6f22b050ca000fab302c2.png" /></p>
+<p><strong>List</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 340 px; H: 96 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: default</p>
+<p>Cashback: default</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=737:14760">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/b3083a690335e2dc48910150d5b93a5dcb0e7c5c70797bd586d3ee48170c2462.png" /></p>
+<p><strong>List</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 340 px; H: 135 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: default</p>
+<p>Cashback: default</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=736:14413">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/01742c141371a6564476ab48de40d26ceccf5ce6864d052d2e93583bcf018133.png" /></p>
+<p><strong>Details / Item</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 288 px; H: 96 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: default</p>
+<p>Icon: off</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=736:14414">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/ca8862d81ab93b522b0a129f66e2d2ab2a59380bc9e7d4e942745b4a8247b866.png" /></p>
+<p><strong>Details / Item</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 288 px; H: 96 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: default</p>
+<p>Icon: on</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=736:14415">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/a69fafdc6c4b29a267a08372fa6de9fdd94c1136576b8c45c7835ff4de6e3978.png" /></p>
+<p><strong>Details / Item</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 288 px; H: 96 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: default</p>
+<p>Icon: on</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=736:14416">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/b9158fa26f35940d09945f467b5f49e414da873225cb3111140c909c19e28cd5.png" /></p>
+<p><strong>Details / Item</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 288 px; H: 72 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: inline</p>
+<p>Icon: off</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=736:14417">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/3e295b4a0df7da09c95d221c50e2dcff80d5c6538ab26f8c3bca1a0ffd7549e7.png" /></p>
+<p><strong>Details / Item</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 288 px; H: 96 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Type: multi</p>
+<p>Icon: off</p>
+<hr />
+<h2>Design assets</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Kind</th>
+<th>Figma library</th>
+<th>Size</th>
+<th>Image</th>
+<th>Figma JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DO 4 Example Text</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DONT 2 Example Link</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - Link Element 2</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>340×135</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - Link Element 1</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>340×96</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - List Element 2</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>288×96</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - List Element 3</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>288×96</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - List Element 4</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>288×72</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - List Element 5</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>288×96</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Variants - List Element 1</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>288×96</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Size and Padding - Bottom Sheet</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>802×476</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Anatomy - Bottom Sheet</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>802×434</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DONT 4 Example Text</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DONT 3 Example Text with icon</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DO 3 Example Text with icon</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DO 2 Example Link</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DONT 1 Example List</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DO 1 Example List</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>320×568</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></main>
+<footer class="site">Offline archive of the Nuri Design System &middot; taken 6 December 2026 &middot;
+<a href="https://github.com/nuri-com/nuri-design-system-archive">source repository</a></footer>
+</body>
+</html>

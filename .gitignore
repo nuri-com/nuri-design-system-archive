@@ -1,0 +1,13 @@
+# Secrets: OAuth tokens and the viewer session token must never be committed
+tools/oauth_token.json
+tools/oauth_state.json
+tools/oauth_callback.json
+raw/viewer_session.json
+mcp/asset_log.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Local scratch
+pages/_probe/

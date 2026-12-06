@@ -1,0 +1,147 @@
+{
+ "id": "791:31960",
+ "name": "Coming soon",
+ "type": "FRAME",
+ "blendMode": "PASS_THROUGH",
+ "children": [
+  {
+   "id": "791:31959",
+   "name": "🚧 COMING SOON",
+   "type": "TEXT",
+   "blendMode": "PASS_THROUGH",
+   "absoluteBoundingBox": {
+    "x": 720.0,
+    "y": 103.0,
+    "width": 223.0,
+    "height": 60.0
+   },
+   "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+   },
+   "layoutAlign": "INHERIT",
+   "layoutGrow": 0.0,
+   "fills": [
+    {
+     "blendMode": "NORMAL",
+     "type": "SOLID",
+     "color": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+     }
+    }
+   ],
+   "strokes": [],
+   "strokeWeight": 1.0,
+   "strokeAlign": "OUTSIDE",
+   "effects": [],
+   "characters": "🚧\n\nCOMING SOON",
+   "style": {
+    "fontFamily": "Inter",
+    "fontPostScriptName": "Inter-Bold",
+    "fontWeight": 700,
+    "textAutoResize": "WIDTH_AND_HEIGHT",
+    "fontSize": 30.0,
+    "textAlignHorizontal": "CENTER",
+    "textAlignVertical": "CENTER",
+    "letterSpacing": 0.0,
+    "lineHeightPx": 20.0,
+    "lineHeightPercent": 56.88888931274414,
+    "lineHeightPercentFontSize": 66.66666412353516,
+    "lineHeightUnit": "PIXELS"
+   },
+   "layoutVersion": 3,
+   "characterStyleOverrides": [],
+   "styleOverrideTable": {
+    "3": {
+     "fills": [
+      {
+       "blendMode": "NORMAL",
+       "type": "IMAGE",
+       "scaleMode": "STRETCH",
+       "imageRef": null,
+       "imageTransform": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "lineTypes": [
+    "NONE",
+    "NONE",
+    "NONE"
+   ],
+   "lineIndentations": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "absoluteBoundingBox": {
+  "x": 620.0,
+  "y": 3.0,
+  "width": 423.0,
+  "height": 260.0
+ },
+ "constraints": {
+  "vertical": "TOP",
+  "horizontal": "LEFT"
+ },
+ "clipsContent": false,
+ "background": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 0.7843137383460999,
+    "b": 0.7490196228027344,
+    "a": 1.0
+   }
+  }
+ ],
+ "fills": [
+  {
+   "blendMode": "NORMAL",
+   "type": "SOLID",
+   "color": {
+    "r": 1.0,
+    "g": 0.7843137383460999,
+    "b": 0.7490196228027344,
+    "a": 1.0
+   }
+  }
+ ],
+ "strokes": [],
+ "strokeWeight": 1.0,
+ "strokeAlign": "INSIDE",
+ "backgroundColor": {
+  "r": 1.0,
+  "g": 0.7843137383460999,
+  "b": 0.7490196228027344,
+  "a": 1.0
+ },
+ "styles": {
+  "fills": "793:31972"
+ },
+ "layoutMode": "HORIZONTAL",
+ "itemSpacing": 10.0,
+ "paddingLeft": 100.0,
+ "paddingRight": 100.0,
+ "paddingTop": 100.0,
+ "paddingBottom": 100.0,
+ "effects": []
+}

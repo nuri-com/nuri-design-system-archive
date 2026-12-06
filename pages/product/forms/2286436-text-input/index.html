@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text input · Nuri Design System</title>
+<link rel="stylesheet" href="../../../../site.css">
+</head>
+<body>
+<header class="site"><div class="in">
+<b>Nuri Design System</b>
+<nav>
+<a href="../../../../index.html">Home</a>
+<a href="../../../../files.html">All files</a>
+<a href="../../../../raw/pages.json">pages.json</a>
+<a href="../../../../raw/blocks.json">blocks.json</a>
+<a href="../../../../assets_manifest.json">asset manifest</a>
+<a href="https://github.com/nuri-com/nuri-design-system-archive">GitHub</a>
+</nav>
+</div></header>
+<main>
+<p class="crumb"><a href="../../../../index.html">Home</a> / Product / Forms</p><h1>Text input</h1><p class="meta">page id <code>2286436</code> &middot; last updated 2022-05-02T09:45:25.556Z &middot; <a href="../../../../render/product/forms/2286436-text-input/page.pdf">PDF</a> &middot; <a href="../../../../render/product/forms/2286436-text-input/page.png">PNG</a> &middot; <a href="../../../../render/product/forms/2286436-text-input/page-2.png">PNG-2</a> &middot; <a href="../../../../pages/product/forms/2286436-text-input/index.md">markdown</a> &middot; <a href="../../../../pages-raw/2286436-text-input.md">raw delta</a></p><ul>
+<li>page id: <code>2286436</code></li>
+<li>navigation: Product / Forms</li>
+<li>last updated: 2022-05-02T09:45:25.556Z</li>
+<li>version id: 95446781</li>
+</ul>
+<h1>Overview</h1>
+<h2>Introduction</h2>
+<p>Text inputs allow users to enter text with a keyboard. We often use them in forms to collect information to be used by a program.</p>
+<h3>Input types</h3>
+<p>Text input can display user input in two different ways:</p>
+<ul>
+<li><strong>Text input</strong> with a single line of text</li>
+<li><strong>Text area</strong> with several lines of text in a fixed height text input </li>
+</ul>
+<h2>Anatomy</h2>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=807:32663">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/35037184037a887a8ad90888375fba2f59689f27eb10bddfd5ca3703ec72211d.png" /></p>
+<p><strong>Anatomy - Input</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 802 px; H: 250 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>1.</strong> <strong>Containers</strong> improve the discoverability of text fields by creating a contrast between the text field and surrounding content. The container has rounded top corners and square bottom corners.</p>
+<p><strong>2. Label text</strong> is used to inform users as to what information is requested for a text field. Every text field should have a label. Label text should always be visible, moving from the middle of the text field to the top (if the field is selected).</p>
+<p><strong>3. Input text</strong> is text the user has entered into a text field</p>
+<p><strong>4. Helper text</strong> conveys additional guidance about the input field, such as how it will be used. It should only take up a single line. In some cases, helper text can be swapped with error text that will guide users. Error messages are displayed below the input line, replacing helper text until fixed.</p>
+<p><strong>5.</strong> <strong>Trailing icon</strong> is mostly used for actions like showing a password with an eye icon or giving voice input with a microphone icon, etc. </p>
+<p><strong>6.</strong> <strong>Activation indicator</strong> set focus to active input field.</p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=815:31516">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/5aaf99cf379fb372b98c97b5035c9ff415cf5b34038b2363b4292f7e10dc739b.png" /></p>
+<p><strong>Trailing Icon Variants</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 416 px; H: 333 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>1. Password visibility toggle</strong></p>
+<p>Password fields can be built to show and hide text with an icon only button.</p>
+<p><strong>2. Dropdown icon</strong></p>
+<p>A dropdown arrow indicates that a text field has a nested selection component.</p>
+<p><strong>3. Valid or error icon</strong></p>
+<p>Iconography can indicate both valid and invalid inputs, making error states clear for colorblind users.</p>
+<hr />
+<h3>States</h3>
+<p><strong>Text input</strong></p>
+<p>Text inputs are single-line fields, as the cursor reaches the right field edge, text longer than the input line automatically scrolls left.</p>
+<p>Single-line fields are not suitable for collecting long responses. For those, use a text area instead.</p>
+<p>Text input has six states — <strong>enabled, focus, filled, disable (read only), success</strong> and <strong>error.</strong> </p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31438">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/c873e9be51202a5e779070cf9f8aa8f1af52b6aaccb01dd078cbe6461deee8d4.png" /></p>
+<p><strong>State - Default</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 127 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31450">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/e90550653fe014f4b5cd72d9b5a57e20f6d9996c67797ede9414cf666ec37188.png" /></p>
+<p><strong>State - Focus</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 127 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31471">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/521f87c585ebc988d16700f98b2084bf252ea104da6a310617fae8b9dface37e.png" /></p>
+<p><strong>State - Filled</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 127 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31500">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/c7d7ca62cb2af46256e396ee7fdbb6e8986c8c1376331ec18f68af2728c3e02a.png" /></p>
+<p><strong>State - Disable</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 127 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31560">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/3fae9e3c6ce221940a7be1801266990350ec7314d3a00909f0ae699db33421bb.png" /></p>
+<p><strong>State - Succes</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 102 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=809:31532">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/4121ffdb079daf6e16572c7f48246b7d6ba681f5fb4a4bbd2a71eff358e7f127.png" /></p>
+<p><strong>State - Error</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 127 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Text area</strong> </p>
+<p>Text areas are taller than text fields and wrap overflow text onto a new line. They are a fixed height and scroll vertically when the cursor reaches the bottom of the field.</p>
+<p>The large initial size indicates that longer responses are possible and encouraged.</p>
+<p>Text areas has has six states — <strong>enabled, focus, filled, disable (read only), success</strong> and <strong>error.</strong> </p>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31664">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/4ab3947c2516553dd4ad65780d99bc110504319d9fc44b021e766dc95c172d5b.png" /></p>
+<p><strong>State - Area - Default</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 184 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31821">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/b9f08ce6a537dbe70d4b451a6e0bfb43f4a5ce659ee8b4d4b291158379cfa37f.png" /></p>
+<p><strong>State - Area - Focus</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 184 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31839">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/d0d5ebb5d584dd24bbfc9017c751c66037853332e80ad708e5e691ccbd11a1f3.png" /></p>
+<p><strong>State - Area - Filled</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 184 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31853">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/e857ddc65b31e62da7489787cd1567df2ac7d838ddf19bb285bc8fdee3205d6d.png" /></p>
+<p><strong>State - Area - Disbale</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 184 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31872">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/189e28db76a64ef4e74db110bf04cb2ee8a91bd2be51e4ff93e8e1c7a0c1a5f2.png" /></p>
+<p><strong>State - Area - Success</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 158 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=810:31865">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/54fb00f5e9f5b30c97c1a8fa856f9d90ca45a452cf4defed0a2a008d65bdfda3.png" /></p>
+<p><strong>State - Area - Error</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 184 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Validation</h3>
+<p><strong>Success indicator</strong></p>
+<ul>
+<li>Indicate Successful Entry for input fields</li>
+<li>Inline validation (a green checkmark) is used to indicate successful completion. It appears as if the field value is being typed and would prevent users from guessing or checking multiple times if what they’ve entered meets the guidelines set by the system.</li>
+<li>Don’t validate after each character is typed.</li>
+<li>The inline validation messages should appear <strong>500 milliseconds</strong> after the user has stopped typing/after the input field is out of focus.</li>
+</ul>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=817:31797">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/72b70d78e2e1a529a0140535cb4a5099f6cfb97b259713a823bc1b9f760cb121.png" /></p>
+<p><strong>Validation - Succes</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 180 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Error indicator</strong></p>
+<ul>
+<li>Indicate Error Entry for input fields</li>
+<li>Inline validation (a red exclamation mark) is used to indicate an error. It appears as if the field value is being typed and would prevent users from guessing or checking multiple times if what they’ve entered meets the guidelines set by the system.</li>
+<li>Don’t validate after each character is typed.</li>
+<li>The inline validation messages should appear <strong>500 milliseconds</strong> after the user has stopped typing/after the input field is out of focus.</li>
+</ul>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=817:31832">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/56be09deab81a3e844304d3626114fb4292c2424fc020c9758f6ad78ef9f6f41.png" /></p>
+<p><strong>Validation - Error</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#F0F0F0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 375 px; H: 333 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<h2>*</h2>
+<h1>Usage</h1>
+<h2>Size and Padding</h2>
+<p><a href="https://www.figma.com/design/b1MzhkuMxqiI89kktPhBwH/?node-id=807:32725">Figma source</a></p>
+<p><img alt="" src="../../../../assets/mcp/f769e836b271f1da4af937dd52714bca11a52c1fb8f3eb0520c48133aad745d1.png" /></p>
+<p><strong>Size and Padding - Input</strong></p>
+<p><strong>Style</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Fills</td>
+<td style="text-align: left;">Fill</td>
+<td style="text-align: left;">#FFFFFF</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Weight</td>
+<td style="text-align: left;">1 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Borders</td>
+<td style="text-align: left;">Align</td>
+<td style="text-align: left;">Inside</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attributes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Attribute</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Position</td>
+<td style="text-align: left;">X: 0 px; Y: 0 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Size</td>
+<td style="text-align: left;">W: 802 px; H: 365 px</td>
+</tr>
+<tr>
+<td style="text-align: left;">Opacity</td>
+<td style="text-align: left;">100%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Character Limit</h3>
+<p>The number of characters is a guideline and has to be checked with the final copy text </p>
+<p><img alt="" src="../../../../assets/mcp/768ed3961309abe51df634725dca2da7b595225b3330924352b598942a82ab54.png" /></p>
+<p><strong>Character limit - Input</strong></p>
+<hr />
+<h2>Guidelines</h2>
+<ul>
+<li>Keep input labels brief and use placeholder or supporting text to add additional explanatory information if necessary.</li>
+<li>Use an Input Icon to clarify the value of an input field.</li>
+<li>If you limit the number of characters in a field, you should display a counter to inform the user of the limitation.</li>
+<li>Field widths should roughly approximate the intended input. A field for a three-character month, for example, shouldn’t appear to accommodate twenty characters.</li>
+<li>Use status to provide user feedback for errors and warnings.</li>
+</ul>
+<hr />
+<h2>Design assets</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Kind</th>
+<th>Figma library</th>
+<th>Size</th>
+<th>Image</th>
+<th>Figma JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Validation - Succes</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×180</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Character limit - Input</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>802×250</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Size and Padding - Input</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>802×365</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Validation - Error</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×333</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Default</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×184</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Focus</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×184</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Filled</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×184</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Disbale</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×184</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Error</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×184</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Area - Success</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×158</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Trailing Icon Variants</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>416×333</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Anatomy - Input</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>802×250</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Default</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×127</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Focus</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×127</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Filled</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×127</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Disable</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×127</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Error</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×127</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>State - Succes</td>
+<td>artboard</td>
+<td>Nuri design-system</td>
+<td>375×102</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></main>
+<footer class="site">Offline archive of the Nuri Design System &middot; taken 6 December 2026 &middot;
+<a href="https://github.com/nuri-com/nuri-design-system-archive">source repository</a></footer>
+</body>
+</html>
